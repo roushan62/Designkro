@@ -232,7 +232,7 @@ the point.
 | Concept | *The Breathing Plan* — biophilic contemporary |
 | Renders | 39 shots planned, 5 produced |
 | Deck | 17 slides (includes a visual-in-production slide) |
-| Gate | PASS — 0 errors, 0 warnings, 13 ok |
+| Gate | PASS — 0 errors, 1 warning, 13 ok (visual-in-production) |
 
 ```bash
 cd examples/sample-corporate-office

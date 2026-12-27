@@ -147,8 +147,9 @@ and the model builds. Save the `.skp`; export `.dae` or `.obj` if needed.
 
 ### `out/qc-report.md`
 
-The gate report: 0 errors, 0 warnings, 13 ok. Read the findings to see what was
-checked.
+The gate report: 0 errors, 1 warning, 13 ok. The warning is the honest
+visual-in-production note for the 12 priority spaces without a render. Read the
+findings to see what was checked.
 
 ---
 
