@@ -1,0 +1,919 @@
+{
+  "units": "m",
+  "shell": {
+    "w": 56.0,
+    "d": 52.0,
+    "polygon": [
+      [
+        0,
+        0
+      ],
+      [
+        56.0,
+        0
+      ],
+      [
+        56.0,
+        52.0
+      ],
+      [
+        0,
+        52.0
+      ]
+    ]
+  },
+  "north_angle_deg": 0,
+  "note": "Traced from drawing A-101 rev C. Verify on site before construction.",
+  "rooms": [
+    {
+      "zone_id": "Z01",
+      "name": "Reception",
+      "type": "reception",
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "area_m2": 144,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [
+        "S"
+      ],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z02",
+      "name": "Waiting lounge",
+      "type": "waiting",
+      "polygon": [
+        [
+          12,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "area_m2": 96,
+      "capacity": 4,
+      "height": 3.2,
+      "windows": [
+        "S"
+      ],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z03",
+      "name": "Workstation A",
+      "type": "workstation",
+      "polygon": [
+        [
+          20,
+          0
+        ],
+        [
+          36,
+          0
+        ],
+        [
+          36,
+          12
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "area_m2": 192,
+      "capacity": 26,
+      "height": 3.2,
+      "windows": [
+        "S",
+        "E"
+      ],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z04",
+      "name": "Pantry",
+      "type": "pantry",
+      "polygon": [
+        [
+          36,
+          0
+        ],
+        [
+          44,
+          0
+        ],
+        [
+          44,
+          12
+        ],
+        [
+          36,
+          12
+        ]
+      ],
+      "area_m2": 96,
+      "capacity": 20,
+      "height": 3.2,
+      "windows": [
+        "S",
+        "E"
+      ],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z05",
+      "name": "Breakout",
+      "type": "breakout",
+      "polygon": [
+        [
+          44,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          52,
+          12
+        ],
+        [
+          44,
+          12
+        ]
+      ],
+      "area_m2": 96,
+      "capacity": 10,
+      "height": 3.2,
+      "windows": [
+        "S",
+        "E"
+      ],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z06",
+      "name": "Workstation B",
+      "type": "workstation",
+      "polygon": [
+        [
+          0,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "area_m2": 160,
+      "capacity": 20,
+      "height": 3.2,
+      "windows": [
+        "W"
+      ],
+      "doors": [
+        "E"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z07",
+      "name": "Meeting 1",
+      "type": "meeting",
+      "polygon": [
+        [
+          20,
+          12
+        ],
+        [
+          26,
+          12
+        ],
+        [
+          26,
+          20
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "area_m2": 48,
+      "capacity": 8,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z08",
+      "name": "Meeting 2",
+      "type": "meeting",
+      "polygon": [
+        [
+          26,
+          12
+        ],
+        [
+          32,
+          12
+        ],
+        [
+          32,
+          20
+        ],
+        [
+          26,
+          20
+        ]
+      ],
+      "area_m2": 48,
+      "capacity": 6,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z09",
+      "name": "Boardroom",
+      "type": "boardroom",
+      "polygon": [
+        [
+          32,
+          12
+        ],
+        [
+          44,
+          12
+        ],
+        [
+          44,
+          20
+        ],
+        [
+          32,
+          20
+        ]
+      ],
+      "area_m2": 96,
+      "capacity": 14,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z10",
+      "name": "MD cabin",
+      "type": "md_cabin",
+      "polygon": [
+        [
+          44,
+          12
+        ],
+        [
+          52,
+          12
+        ],
+        [
+          52,
+          20
+        ],
+        [
+          44,
+          20
+        ]
+      ],
+      "area_m2": 64,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [
+        "E"
+      ],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z11",
+      "name": "Washrooms",
+      "type": "washroom",
+      "polygon": [
+        [
+          20,
+          20
+        ],
+        [
+          26,
+          20
+        ],
+        [
+          26,
+          30
+        ],
+        [
+          20,
+          30
+        ]
+      ],
+      "area_m2": 60,
+      "capacity": 6,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z12",
+      "name": "Server room",
+      "type": "server",
+      "polygon": [
+        [
+          26,
+          20
+        ],
+        [
+          30,
+          20
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          26,
+          30
+        ]
+      ],
+      "area_m2": 40,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z13",
+      "name": "Store",
+      "type": "store",
+      "polygon": [
+        [
+          30,
+          20
+        ],
+        [
+          33,
+          20
+        ],
+        [
+          33,
+          30
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "area_m2": 30,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z14",
+      "name": "Wellness room",
+      "type": "wellness",
+      "polygon": [
+        [
+          33,
+          20
+        ],
+        [
+          37,
+          20
+        ],
+        [
+          37,
+          30
+        ],
+        [
+          33,
+          30
+        ]
+      ],
+      "area_m2": 40,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z15",
+      "name": "Phone booths",
+      "type": "phone_booth",
+      "polygon": [
+        [
+          37,
+          20
+        ],
+        [
+          40,
+          20
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          37,
+          30
+        ]
+      ],
+      "area_m2": 30,
+      "capacity": 3,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "N"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z16",
+      "name": "Workstation C",
+      "type": "workstation",
+      "polygon": [
+        [
+          0,
+          30
+        ],
+        [
+          16,
+          30
+        ],
+        [
+          16,
+          39
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "area_m2": 144,
+      "capacity": 20,
+      "height": 3.2,
+      "windows": [
+        "W"
+      ],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z17",
+      "name": "Design studio",
+      "type": "studio",
+      "polygon": [
+        [
+          16,
+          30
+        ],
+        [
+          28,
+          30
+        ],
+        [
+          28,
+          39
+        ],
+        [
+          16,
+          39
+        ]
+      ],
+      "area_m2": 108,
+      "capacity": 12,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z18",
+      "name": "Training room",
+      "type": "training",
+      "polygon": [
+        [
+          28,
+          30
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          40,
+          39
+        ],
+        [
+          28,
+          39
+        ]
+      ],
+      "area_m2": 108,
+      "capacity": 24,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z19",
+      "name": "Manager cabins",
+      "type": "cabin",
+      "polygon": [
+        [
+          40,
+          30
+        ],
+        [
+          52,
+          30
+        ],
+        [
+          52,
+          39
+        ],
+        [
+          40,
+          39
+        ]
+      ],
+      "area_m2": 108,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [
+        "E"
+      ],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z20",
+      "name": "Workstation D",
+      "type": "workstation",
+      "polygon": [
+        [
+          0,
+          39
+        ],
+        [
+          20,
+          39
+        ],
+        [
+          20,
+          48
+        ],
+        [
+          0,
+          48
+        ]
+      ],
+      "area_m2": 180,
+      "capacity": 22,
+      "height": 3.2,
+      "windows": [
+        "W",
+        "N"
+      ],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z21",
+      "name": "Meeting 3",
+      "type": "meeting",
+      "polygon": [
+        [
+          20,
+          39
+        ],
+        [
+          28,
+          39
+        ],
+        [
+          28,
+          48
+        ],
+        [
+          20,
+          48
+        ]
+      ],
+      "area_m2": 72,
+      "capacity": 10,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z22",
+      "name": "Focus room",
+      "type": "focus",
+      "polygon": [
+        [
+          28,
+          39
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          36,
+          48
+        ],
+        [
+          28,
+          48
+        ]
+      ],
+      "area_m2": 72,
+      "capacity": 10,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z23",
+      "name": "Breakout 2",
+      "type": "breakout",
+      "polygon": [
+        [
+          36,
+          39
+        ],
+        [
+          44,
+          39
+        ],
+        [
+          44,
+          48
+        ],
+        [
+          36,
+          48
+        ]
+      ],
+      "area_m2": 72,
+      "capacity": 8,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z24",
+      "name": "Store 2",
+      "type": "store",
+      "polygon": [
+        [
+          44,
+          39
+        ],
+        [
+          52,
+          39
+        ],
+        [
+          52,
+          48
+        ],
+        [
+          44,
+          48
+        ]
+      ],
+      "area_m2": 72,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [],
+      "doors": [
+        "S"
+      ],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z25",
+      "name": "Main spine",
+      "type": "circulation",
+      "polygon": [
+        [
+          52,
+          0
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          56,
+          52
+        ],
+        [
+          0,
+          52
+        ],
+        [
+          0,
+          48
+        ],
+        [
+          52,
+          48
+        ]
+      ],
+      "area_m2": 416.0,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [],
+      "doors": [],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z26",
+      "name": "Core west lobby",
+      "type": "circulation",
+      "polygon": [
+        [
+          0,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "area_m2": 200.0,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [],
+      "doors": [],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    },
+    {
+      "zone_id": "Z27",
+      "name": "Core east lobby",
+      "type": "circulation",
+      "polygon": [
+        [
+          40,
+          20
+        ],
+        [
+          52,
+          20
+        ],
+        [
+          52,
+          30
+        ],
+        [
+          40,
+          30
+        ]
+      ],
+      "area_m2": 120.0,
+      "capacity": 0,
+      "height": 3.2,
+      "windows": [],
+      "doors": [],
+      "confidence": "measured",
+      "source_ref": "A-101 rev C"
+    }
+  ]
+}

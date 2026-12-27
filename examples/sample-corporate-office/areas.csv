@@ -1,0 +1,28 @@
+zone_id,name,type,floor,area_m2,capacity,adjacency,windows,window_wall,door_width_mm,clear_width_mm,clear_height_m,max_travel_m,acoustic_note,notes,source_ref,confidence,x,y,w,d
+Z01,Reception,reception,L3,144,0,Z02;Z03,1,S,1200,1800,3.2,32,,"Fluted oak desk, brass brand wall, lounge",A-101 rev C,measured,0,0,12,12
+Z02,Waiting lounge,waiting,L3,96,4,Z01;Z03,1,S,1000,1800,3.2,32,,"Two sofas, low table, rug",A-101 rev C,measured,12,0,8,12
+Z03,Workstation A,workstation,L3,192,26,Z01;Z04;Z06,2,S;E,1000,1800,3.2,32,,Benching clusters of 6-8,A-101 rev C,measured,20,0,16,12
+Z04,Pantry,pantry,L3,96,20,Z03;Z05,2,S;E,1000,1800,3.2,32,Acoustic lobby / canopy,"Counter, communal table, coffee bar; acoustic lobby to Z03",A-101 rev C,measured,36,0,8,12
+Z05,Breakout,breakout,L3,96,10,Z04,2,S;E,1000,1800,3.2,32,,Soft seating and writable wall,A-101 rev C,measured,44,0,8,12
+Z06,Workstation B,workstation,L3,160,20,Z03;Z07,1,W,1000,1800,3.2,32,,Benching with sit-stand at 30%,A-101 rev C,measured,0,12,20,8
+Z07,Meeting 1,meeting,L3,48,8,Z06;Z08,0,,1000,1800,3.2,32,STC 45+ partition,"Display wall, acoustic panels",A-101 rev C,measured,20,12,6,8
+Z08,Meeting 2,meeting,L3,48,6,Z07;Z09,0,,1000,1800,3.2,32,STC 45+ partition,Small meeting room,A-101 rev C,measured,26,12,6,8
+Z09,Boardroom,boardroom,L3,96,14,Z08;Z10,0,,1200,1800,3.2,32,STC 45+ partition,"Walnut table, brand wall, credenza",A-101 rev C,measured,32,12,12,8
+Z10,MD cabin,md_cabin,L3,64,0,Z09,1,E,1200,1800,3.2,32,STC 45+ partition,"Desk, lounge, 4-seat table",A-101 rev C,measured,44,12,8,8
+Z11,Washrooms,washroom,L3,60,6,Z25,0,,1000,1800,3.2,32,,"Gents and ladies, stone vanity",A-101 rev C,measured,20,20,6,10
+Z12,Server room,server,L3,40,0,Z25,0,,1000,1800,3.2,32,,"Racks, UPS, dedicated cooling",A-101 rev C,measured,26,20,4,10
+Z13,Store,store,L3,30,0,Z25,0,,1000,1800,3.2,32,,Stationery and AV,A-101 rev C,measured,30,20,3,10
+Z14,Wellness room,wellness,L3,40,0,Z25,0,,1000,1800,3.2,32,,"Recliner, dimmable light, lockable",A-101 rev C,measured,33,20,4,10
+Z15,Phone booths,phone_booth,L3,30,3,Z25,0,,1000,1800,3.2,32,Acoustic lobby / canopy,Three acoustic pods,A-101 rev C,measured,37,20,3,10
+Z16,Workstation C,workstation,L3,144,20,Z06;Z20,1,W,1000,1800,3.2,32,Acoustic lobby / canopy,"Benching, acoustic screens",A-101 rev C,measured,0,30,16,9
+Z17,Design studio,studio,L3,108,12,Z16;Z18,0,,1000,1800,3.2,32,,"Long tables, pin-up wall; borrowed light from Z16",A-101 rev C,measured,16,30,12,9
+Z18,Training room,training,L3,108,24,Z17;Z21,0,,1000,1800,3.2,32,STC 45+ partition,"Modular tables, writing wall",A-101 rev C,measured,28,30,12,9
+Z19,Manager cabins,cabin,L3,108,0,Z10;Z22,1,E,1000,1800,3.2,32,STC 45+ partition,Four cabins of 27 m2,A-101 rev C,measured,40,30,12,9
+Z20,Workstation D,workstation,L3,180,22,Z16;Z21,2,W;N,1000,1800,3.2,32,,Benching and project tables,A-101 rev C,measured,0,39,20,9
+Z21,Meeting 3,meeting,L3,72,10,Z18;Z20,0,,1000,1800,3.2,32,STC 45+ partition,Display wall and acoustic panels,A-101 rev C,measured,20,39,8,9
+Z22,Focus room,focus,L3,72,10,Z19;Z23,0,,1000,1800,3.2,32,,"Library setting, task lights",A-101 rev C,measured,28,39,8,9
+Z23,Breakout 2,breakout,L3,72,8,Z22;Z24,0,,1000,1800,3.2,32,Acoustic lobby / canopy,Soft seating and planters; acoustic canopy to Z22,A-101 rev C,measured,36,39,8,9
+Z24,Store 2,store,L3,72,0,Z23,0,,1000,1800,3.2,32,, AV and pantry overflow,A-101 rev C,measured,44,39,8,9
+Z25,Main spine,circulation,L3,416.0,0,,0,,0,1800,3.2,40,,"Perimeter spine, lift lobby and north gallery",A-101 rev C,measured,,,,
+Z26,Core west lobby,circulation,L3,200.0,0,,0,,0,1800,3.2,40,,Lift lobby and waiting,A-101 rev C,measured,,,,
+Z27,Core east lobby,circulation,L3,120.0,0,,0,,0,1800,3.2,40,,Service lobby,A-101 rev C,measured,,,,

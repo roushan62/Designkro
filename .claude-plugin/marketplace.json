@@ -1,0 +1,17 @@
+{
+  "name": "designkro",
+  "displayName": "Designkro",
+  "description": "The 2D-to-3D office studio for Claude Code: concept, area review, BOQ compliance, photoreal renders, client proposal and browser 3D.",
+  "owner": {
+    "name": "roushan62"
+  },
+  "plugins": [
+    {
+      "name": "designkro",
+      "source": "./plugins/designkro",
+      "description": "Interior-design studio pipeline: 2D layout in, client proposal out.",
+      "category": "design",
+      "tags": ["interior-design", "architecture", "rendering", "workplace", "proposal"]
+    }
+  ]
+}

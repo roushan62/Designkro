@@ -1,0 +1,72 @@
+item_id,category,description,zone_id,quantity,unit,rate,scope,notes
+B001,flooring,Engineered oak timber 190 mm planks with natural oil,COMMON,1560,sqm,4730,in_scope,Focus meeting and circulation
+B002,flooring,Commercial carpet tiles 500x500 with acoustic backing,COMMON,1120,sqm,2596,in_scope,Workstations
+B003,flooring,Non-slip porcelain tile in wet areas,COMMON,120,sqm,3036,in_scope,Washrooms and pantry
+B004,ceilings,Exposed ceiling with acoustic rafts and painted services,COMMON,1980,sqm,2310,in_scope,Open office
+B005,ceilings,Gypsum ceiling with concealed cove and acoustic lining,COMMON,560,sqm,3850,in_scope,Meeting boardroom cabins
+B006,partitions,100 mm gypsum partition with acoustic insulation,COMMON,420,sqm,3256,in_scope,Full height to slab
+B007,partitions,Double-glazed acoustic partition with slim black frames,COMMON,180,sqm,9570,in_scope,STC 45
+B008,doors,Solid flush door with acoustic seals and lever hardware,COMMON,22,nos,62700,in_scope,Office and meeting
+B009,electrical,Floor box with power data and USB-C at each desk,COMMON,110,nos,9460,in_scope,Integrated
+B010,electrical,Lighting control DALI-2 with daylight and occupancy sensors,COMMON,1,lot,1144000,in_scope,Whole floor
+B011,lighting,Deep-recessed anti-glare downlight 3000K UGR<19,COMMON,240,nos,7260,in_scope,Focus zones
+B012,lighting,Linear pendant 3000K over meeting and pantry tables,COMMON,36,nos,41800,in_scope,Dimmable
+B013,hvac,VRF indoor units and linear diffusers,COMMON,1,lot,4620000,in_scope,Retained base build
+B014,fire,Addressable detection and sprinkler modifications,COMMON,1,lot,1496000,in_scope,Code compliance
+B015,it_av,Common AV backbone and meeting room scheduling,COMMON,1,lot,1056000,in_scope,All meeting rooms
+B016,signage,Wayfinding and room signage system,COMMON,1,lot,363000,in_scope,Eco brass
+B017,soft_furnishings,Sheer roller blinds to east and south glazing,COMMON,340,sqm,2816,in_scope,Glare control
+B018,misc,Preliminaries protection and hoarding,COMMON,1,lot,792000,in_scope,Whole floor
+B019,furniture,Reception desk in fluted oak with stone top,Z01,1,nos,1144000,in_scope,Custom
+B020,furniture,Lounge seating for reception and waiting,Z01,1,lot,627000,in_scope,Sofa and chairs
+B021,greenery,Living green wall with irrigation cassette,Z01,16,sqm,19360,in_scope,Reception backdrop
+B022,workstations,Height-adjustable sit-stand desk 1400x700 with cable tray,Z03,10,nos,56100,in_scope,30% of seats
+B023,workstations,Fixed benching desk 1400x700 with shared spine,Z03,16,nos,29040,in_scope,Remainder
+B024,seating,Ergonomic task chair with mesh back,Z03,26,nos,22440,in_scope,All workstations
+B025,workstations,Fixed benching desk 1400x700 with shared spine,Z06,20,nos,29040,in_scope,Benching
+B026,seating,Ergonomic task chair with mesh back,Z06,20,nos,22440,in_scope,All workstations
+B027,workstations,Fixed benching desk 1400x700 with shared spine,Z16,20,nos,29040,in_scope,Benching
+B028,seating,Ergonomic task chair with mesh back,Z16,20,nos,22440,in_scope,All workstations
+B029,workstations,Fixed benching desk 1400x700 with shared spine,Z20,22,nos,29040,in_scope,Benching
+B030,seating,Ergonomic task chair with mesh back,Z20,22,nos,22440,in_scope,All workstations
+B031,workstations,Studio table 2400x1200 with power,Z17,4,nos,62700,in_scope,Shared making tables
+B032,seating,Studio stool and task chair,Z17,12,nos,17160,in_scope,Mixed
+B033,furniture,Focus room desks and shelving,Z22,1,lot,407000,in_scope,Library setting
+B034,seating,Focus room task chairs,Z22,10,nos,20240,in_scope,Quiet work
+B035,furniture,Meeting table 2400x1200 with cable box,Z07,1,nos,319000,in_scope,8 seats
+B036,seating,Meeting chairs,Z07,8,nos,18920,in_scope,Ergonomic
+B037,it_av,Dual display camera bar and soundbar,Z07,1,lot,627000,in_scope,Concealed
+B038,furniture,Meeting table 1800x900,Z08,1,nos,215600,in_scope,6 seats
+B039,seating,Meeting chairs,Z08,6,nos,18920,in_scope,Ergonomic
+B040,it_av,Display and camera bar,Z08,1,lot,429000,in_scope,Concealed
+B041,furniture,Boardroom table 4800x1600 in walnut veneer,Z09,1,nos,1507000,in_scope,14 seats
+B042,seating,Executive boardroom chairs,Z09,14,nos,62700,in_scope,Leather
+B043,it_av,Boardroom video wall and ceiling microphone,Z09,1,lot,2750000,in_scope,Concealed
+B044,furniture,Executive desk and lounge for MD cabin,Z10,1,lot,1067000,in_scope,Walnut veneer
+B045,furniture,Manager cabin desks and credenzas,Z19,4,nos,319000,in_scope,Four cabins
+B046,pantry,Pantry counter with sink dishwasher and under-counter fridge,Z04,1,lot,1584000,in_scope,Quartz top
+B047,pantry,Coffee machine and grinder,Z04,1,nos,429000,in_scope,Commercial
+B048,plumbing,Pantry and washroom plumbing and drainage,Z04,1,lot,836000,in_scope,Wet services
+B049,furniture,Soft seating for breakout,Z05,1,lot,539000,in_scope,Sofa and chairs
+B050,furniture,Soft seating for breakout 2,Z23,1,lot,407000,in_scope,Sofa and planters
+B051,washroom,Stone vanity with trough basin and sensor taps,Z11,2,nos,341000,in_scope,Gents and ladies
+B052,washroom,Full-height WC cubicles with privacy latch,Z11,6,nos,114400,in_scope,Compact laminate
+B053,furniture,Wellness recliner and joinery,Z14,1,lot,363000,in_scope,Lockable room
+B054,furniture,Acoustic phone booths,Z15,3,nos,429000,in_scope,1.2x1.2 m
+B055,furniture,Store shelving,Z13,1,lot,187000,in_scope,Stationery
+B056,furniture,Store shelving,Z24,1,lot,143000,in_scope,AV overflow
+B057,it_av,Server racks UPS and cooling,Z12,1,lot,3190000,in_scope,Dedicated room
+B058,furniture,Training tables and chairs,Z18,1,lot,847000,in_scope,Modular
+B059,it_av,Training display and audio,Z18,1,lot,704000,in_scope,Projector and screen
+B060,furniture,Custom AV credenza and joinery,Z10,1,lot,0,excluded,Not in current scope
+B061,civil,Structural alterations to core wall,Z12,1,lot,0,by_client,Client's contractor
+B062,furniture,Waiting lounge sofa and low table,Z02,1,lot,363000,in_scope,Reception lounge
+B063,seating,Waiting lounge accent chairs,Z02,4,nos,61600,in_scope,Upholstered
+B064,seating,Breakout soft seating,Z05,1,lot,429000,in_scope,Sofa and lounge chairs
+B065,greenery,Interior planting for breakout,Z05,1,lot,99000,in_scope,Planters
+B066,furniture,Training tables and chairs,Z18,1,lot,627000,in_scope,Modular 24 seats
+B067,seating,Training chairs,Z18,24,nos,10560,in_scope,Stackable
+B068,furniture,Meeting table 2400x1200,Z21,1,nos,319000,in_scope,10 seats
+B069,seating,Meeting chairs,Z21,10,nos,18920,in_scope,Ergonomic
+B070,greenery,Interior planting for breakout 2,Z23,1,lot,83600,in_scope,Planters
+B071,seating,Breakout 2 soft seating,Z23,1,lot,319000,in_scope,Sofa and chairs

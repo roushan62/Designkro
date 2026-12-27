@@ -1,0 +1,25 @@
+{
+  "name": "designkro",
+  "displayName": "Designkro — 2D to 3D Office Studio",
+  "version": "1.0.0",
+  "description": "Turn a 2D office layout and client brief into a senior-architect concept, checked area schedule, BOQ-aligned scope matrix, photoreal render prompts, a client proposal PPTX, a render ZIP and a no-install browser 3D preview.",
+  "author": "Designkro",
+  "license": "MIT",
+  "homepage": "https://github.com/roushan62/Designkro",
+  "repository": "https://github.com/roushan62/Designkro",
+  "keywords": [
+    "interior-design",
+    "architecture",
+    "workplace",
+    "office",
+    "rendering",
+    "photorealistic",
+    "sketchup",
+    "client-proposal",
+    "boq",
+    "designkro"
+  ],
+  "skills": [
+    "./skills/designkro-office-studio"
+  ]
+}

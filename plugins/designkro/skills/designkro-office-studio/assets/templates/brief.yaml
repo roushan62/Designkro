@@ -1,0 +1,54 @@
+# Designkro project brief
+# ------------------------
+# Replace every value. Keep the keys; the pipeline reads them by name.
+# Use plain text, no markup. Commas inside a value are fine.
+
+project_name: "Example Corporate Office — 42,000 sq ft"
+client_name: "Example Client Pvt Ltd"
+city: "Gurugram"
+country: "India"
+sector: "Technology"
+gross_area_m2: 3902
+gross_area_sqft: 42000
+carpet_area_m2: 3510
+headcount: 420
+floors: 1
+floor: "Level 3"
+ceiling_height_m: 3.2
+building_type: "Grade A leased office"
+
+# Delivery stage. concept = renders still in production (the gate warns instead
+# of failing on missing hero renders). dd = design development. issue = the deck
+# is going to the client, and every client-facing space must have a hero render.
+stage: "concept"
+
+# Style recipe from assets/style-library/styles.json
+# warm-minimal | industrial-loft | biophilic-contemporary | heritage-craft |
+# tech-forward | hospitality-lounge | boutique-brutalist | scandinavian-light |
+# mid-century-modern | executive-classic | creative-studio | wellness-first
+style_key: "biophilic-contemporary"
+
+# What the client is trying to achieve. 3-5 lines.
+goals:
+  - "Give every team a place to focus and a place to come together."
+  - "Make the client experience match the quality of the work."
+  - "Create a floor that can absorb 20% growth without re-planning."
+  - "Hit the client's ESG targets for low-VOC materials and daylight."
+
+constraints:
+  - "Existing raised floor and sprinkler grid must be retained."
+  - "No structural changes; core walls are load-bearing."
+  - "Budget is fixed; imported finishes are limited to reception and boardroom."
+
+budget_note: "INR 2,400-2,800 per sq ft, excluding AV and loose furniture"
+timeline_note: "Design sign-off in 3 weeks; construction 14 weeks"
+currency: "INR"
+
+# Optional: brand direction, keywords, references, must-haves
+brand_keywords: "calm, precise, generous, sustainable"
+must_haves: "Boardroom for 16, two training rooms, a real cafe, a wellness room"
+avoid: "Open-plan benching in the client zone; cold white lighting; plastic plants"
+
+# Optional: source of truth for the 2D drawing
+drawing_ref: "A-101 / A-102 issued 12 Jan 2026"
+drawing_scale: "1:100"

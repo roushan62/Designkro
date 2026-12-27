@@ -1,0 +1,35 @@
+# Client profile
+# --------------
+# The design concept is only as good as the understanding of the client.
+# Fill this in from the brief, the brand book and the first workshop.
+
+company: "Example Client Pvt Ltd"
+sector: "Technology"
+hq: "Bengaluru"
+city: "Gurugram"
+website: "https://example.com"
+
+brand_personality: "Calm, precise, generous"
+brand_values: "Craft, transparency, long-term thinking"
+brand_colours: "#0F2A3F, #C8A96A, #F2EDE6"
+logo_notes: "Wordmark in a geometric sans; no symbol. Do not stretch or recolour."
+
+culture: "Engineering-led, low hierarchy, high collaboration; Friday demos are a ritual."
+decision_makers:
+  - "Head of Workplace — approves design and budget"
+  - "CFO — approves cost per seat"
+  - "Brand lead — approves graphics and client areas"
+work_patterns: "Hybrid: 3 days in office, peak attendance Tuesday to Thursday."
+headcount: 420
+growth_plan: "20% growth in 24 months; no additional floor."
+
+client_facing: "Yes — enterprise clients visit the boardroom and reception weekly."
+esg_targets: "LEED Gold, low-VOC materials, 30% reduction in lighting energy."
+accessibility: "One accessible workstation per 50 seats; accessible washroom on the floor."
+
+references:
+  - "A calm, crafted office with daylight and planting."
+  - "A boardroom that feels like the best room in the building."
+  - "No open-plan noise in client areas."
+
+notes: "The client rejected a previous scheme for being too 'startup playful'."

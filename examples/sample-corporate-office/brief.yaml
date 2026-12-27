@@ -1,0 +1,44 @@
+project_name: "Meridian Analytics — Gurugram HQ"
+client_name: "Meridian Analytics"
+city: "Gurugram"
+country: "India"
+sector: "Data & analytics"
+gross_area_m2: 2912
+gross_area_sqft: 31339
+carpet_area_m2: 2620
+headcount: 96
+desk_ratio_target: 0.92
+floors: 1
+floor: "Level 3"
+ceiling_height_m: 3.2
+building_type: "Grade A leased office, south-facing glazing"
+
+# The example ships with 5 of the 27 hero renders, so it is issued at concept
+# stage: the gate warns about the missing heroes instead of failing. A real
+# client issue must set this to "issue" and render every priority-1 space.
+stage: "concept"
+
+style_key: "biophilic-contemporary"
+
+goals:
+  - "Give every analyst a quiet desk at the glazing and a place to think together."
+  - "Make the client experience — reception, boardroom, cafe — feel like the brand: calm, precise, generous."
+  - "Prove the ESG story with daylight, low-VOC materials and a living green wall."
+  - "Build a floor that can absorb 20% growth without re-planning."
+
+constraints:
+  - "Existing raised floor and sprinkler grid must be retained."
+  - "Core walls are structural; no new openings."
+  - "Imported finishes limited to reception and boardroom."
+  - "Landlord approval required for any façade or glazing change."
+
+budget_note: "INR 2,600-2,900 per sq ft, excluding AV and loose furniture"
+timeline_note: "Concept sign-off in 3 weeks; construction 14 weeks"
+currency: "INR"
+
+brand_keywords: "calm, precise, generous, sustainable"
+must_haves: "Boardroom for 14, training room for 24, a real cafe, a wellness room"
+avoid: "Open-plan noise in client areas; cold white lighting; plastic plants; faux finishes"
+
+drawing_ref: "A-101 rev C, issued 12 Jan 2026"
+drawing_scale: "1:100"

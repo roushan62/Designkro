@@ -1,0 +1,522 @@
+{
+  "version": "1.0",
+  "note": "Designkro style recipes. Every recipe is a *constraint system*, not a mood board: it fixes materials, lighting, furniture language and camera behaviour so that renders stay buildable and consistent across a 40-room floor.",
+  "styles": [
+    {
+      "key": "warm-minimal",
+      "name": "Warm Minimal / Quiet Luxury",
+      "tagline": "Restraint, craft and daylight. Nothing shouts; everything is touched.",
+      "best_for": ["MD cabin", "boardroom", "client-facing reception", "law, consulting, family offices", "premium B2B"],
+      "avoid_for": ["high-energy startup floors", "youth brands", "industrial logistics"],
+      "cost_index": 1.25,
+      "palette": {
+        "primary": "#C8B49A",
+        "secondary": "#8C7A66",
+        "accent": "#1F2A2E",
+        "neutral_dark": "#22201D",
+        "neutral_light": "#F2EDE6"
+      },
+      "materials": {
+        "floor": "Matte oak engineered timber in wide 190 mm planks, micro-bevel, natural oil finish; large-format warm-grey porcelain in wet zones",
+        "wall": "Lime-plaster feature wall in warm off-white, flush baseboards, fluted oak slats behind reception desk",
+        "ceiling": "Open ceiling painted matte black with exposed services neatly aligned; acoustic rafts in wool felt above focus zones",
+        "joinery": "American oak veneer with horizontal grain, shadow-gap reveals, fluted and reeded details, no visible handles (push-to-open)",
+        "fabric": "Wool-blend boucle and heavy linen in oatmeal, taupe and charcoal",
+        "metal": "Brushed aged brass and blackened steel, 10 mm shadow gaps",
+        "accent": "Travertine or honed Kota stone plinth, hand-thrown ceramic planters"
+      },
+      "lighting": {
+        "cct": "2700-3000K",
+        "lux": "300-500 lux task, 150 lux ambient",
+        "mood": "Warm, low-glare, layered; cove + pendant + task",
+        "fixtures": "Deep-recessed anti-glare downlights (UGR<19), linear wall-wash, brass picture lights, paper-cord pendants over meeting tables"
+      },
+      "furniture_language": "Solid-wood tables with soft radius corners, upholstered high-back task chairs, lounge chairs with visible timber frames, tailored credenzas.",
+      "graphics": "Typography-led, one accent colour, etched brass signage, no gradients.",
+      "camera": {"lens": "24mm tilt-shift", "height_m": 1.35, "aspect": "16:9"},
+      "prompt_anchors": [
+        "warm oak timber with visible grain and micro-bevel joints",
+        "matte lime plaster wall with subtle trowel texture",
+        "brushed aged brass details, blackened steel frames",
+        "wool boucle upholstery in oatmeal",
+        "2700K layered lighting with soft cove wash"
+      ],
+      "prompt_negatives": ["high-gloss surfaces", "chrome", "neon", "bright primary colours", "glossy plastic laminate"],
+      "boq_hooks": ["engineered timber flooring", "veneer joinery", "acoustic rafts", "decorative pendants", "upholstered lounge seating"],
+      "reference_firms": ["Space Matrix", "Zyeta"]
+    },
+    {
+      "key": "industrial-loft",
+      "name": "Industrial Loft",
+      "tagline": "Honest structure, exposed services, rugged surfaces, warm light.",
+      "best_for": ["tech", "logistics", "manufacturing HQ", "creative studios", "large floor plates"],
+      "avoid_for": ["law firms", "healthcare", "luxury retail"],
+      "cost_index": 0.95,
+      "palette": {
+        "primary": "#7C6F64",
+        "secondary": "#3E3A36",
+        "accent": "#C4552B",
+        "neutral_dark": "#1C1A18",
+        "neutral_light": "#E8E2DA"
+      },
+      "materials": {
+        "floor": "Polished concrete with saw-cut control joints, or commercial-grade grey carpet tiles in focus zones",
+        "wall": "Exposed fair-faced concrete, black steel-framed glazing with slim mullions, corrugated corten-look panels as brand feature",
+        "ceiling": "Fully exposed, services painted matte black, cable trays aligned in a strict grid, high-bay pendants",
+        "joinery": "Black steel frames with oak or birch ply infill, perforated metal screens, open shelving",
+        "fabric": "Waxed canvas, heavy cotton duck, charcoal wool",
+        "metal": "Blackened steel, galvanised iron, corten steel",
+        "accent": "Reclaimed teak, terracotta, safety-orange line markings"
+      },
+      "lighting": {
+        "cct": "3000-4000K",
+        "lux": "400-500 lux",
+        "mood": "Directional, high-contrast, industrial pendants",
+        "fixtures": "High-bay linear pendants, black track spots, cage bulkheads, caged task lamps"
+      },
+      "furniture_language": "Steel-and-timber tables, cafe stools, modular soft seating on castors, pin-up boards.",
+      "graphics": "Wayfinding in industrial stencil type, safety-colour accents, large-format environmental graphics.",
+      "camera": {"lens": "20-24mm", "height_m": 1.5, "aspect": "16:9"},
+      "prompt_anchors": [
+        "exposed ceiling with neatly aligned black-painted services and cable trays",
+        "polished concrete floor with fine saw-cut joints",
+        "black steel-framed glass partitions with slim mullions",
+        "high-bay industrial pendant lights at 3500K",
+        "reclaimed teak and perforated metal screens"
+      ],
+      "prompt_negatives": ["suspended gypsum ceiling", "ornate cornices", "pastel colours", "shiny marble"],
+      "boq_hooks": ["exposed services painting", "polished concrete", "steel glazing", "high-bay lighting", "perforated screens"],
+      "reference_firms": ["Zyeta", "ANJ"]
+    },
+    {
+      "key": "biophilic-contemporary",
+      "name": "Biophilic Contemporary",
+      "tagline": "Daylight, planting and natural texture as the primary design move.",
+      "best_for": ["ESG-led corporates", "wellness brands", "GCCs", "any floor with good glazing"],
+      "avoid_for": ["deep-plan basements", "heritage interiors", "very tight budgets"],
+      "cost_index": 1.15,
+      "palette": {
+        "primary": "#7E8F6E",
+        "secondary": "#B9A98C",
+        "accent": "#2F4A3C",
+        "neutral_dark": "#23261F",
+        "neutral_light": "#F1F0E8"
+      },
+      "materials": {
+        "floor": "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "wall": "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "ceiling": "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "joinery": "Solid ash and oak, rounded edges, open shelving with integrated planters",
+        "fabric": "Organic cotton, hemp, wool in sage, clay and sand",
+        "metal": "Patina bronze, matte black",
+        "accent": "Terracotta, handmade ceramic, natural stone"
+      },
+      "lighting": {
+        "cct": "3000-3500K",
+        "lux": "300-500 lux, daylight-linked dimming",
+        "mood": "Airy, dappled, circadian",
+        "fixtures": "Linear pendant with integrated planters, daylight sensors, warm cove, task lamps with fabric shades"
+      },
+      "furniture_language": "Rounded timber tables, upholstered booths, standing leaners, soft modular seating, integrated planters.",
+      "graphics": "Botanical illustration, wayfinding on timber plaques, low-VOC inks.",
+      "camera": {"lens": "24mm", "height_m": 1.4, "aspect": "16:9"},
+      "prompt_anchors": [
+        "living green wall with healthy ferns and pothos, integrated irrigation",
+        "daylight from floor-to-ceiling glazing, sheer roller blinds half open",
+        "solid ash timber with rounded edges",
+        "natural linoleum floor in warm sand",
+        "hanging planters and timber batten ceiling"
+      ],
+      "prompt_negatives": ["plastic plants", "artificial turf", "neon green", "glossy white plastic"],
+      "boq_hooks": ["green wall", "planters", "acoustic PET felt", "timber battens", "daylight sensors"],
+      "reference_firms": ["Space Matrix", "Cherry Hill"]
+    },
+    {
+      "key": "heritage-craft",
+      "name": "Heritage Craft / Indian Modern",
+      "tagline": "Local craft, stone, timber and brass, edited with a modern hand.",
+      "best_for": ["Indian family businesses", "hospitality", "heritage buildings", "craft-led brands", "reception and boardroom"],
+      "avoid_for": ["pure tech floors", "minimalist law firms"],
+      "cost_index": 1.3,
+      "palette": {
+        "primary": "#A9683F",
+        "secondary": "#5C6B5A",
+        "accent": "#B8892F",
+        "neutral_dark": "#2A211B",
+        "neutral_light": "#F4EBDD"
+      },
+      "materials": {
+        "floor": "Honed Kota stone or marble in large slabs with brass inlay strips; dhurrie-rug zones",
+        "wall": "A traditional lime-plaster (araish) finish, jaali screens in sandstone or timber, hand-painted mural panels",
+        "ceiling": "Timber rafters or fibre-cement jaali, brass pendant clusters",
+        "joinery": "Sheesham and teak with brass hardware, cane webbing, hand-carved details used sparingly",
+        "fabric": "Handloom cotton, silk blends, block prints, wool dhurries",
+        "metal": "Brushed brass, aged copper, black iron",
+        "accent": "Indigo, terracotta, deep green, brass"
+      },
+      "lighting": {
+        "cct": "2700K",
+        "lux": "250-400 lux, dramatic accent",
+        "mood": "Warm, layered, textured shadows",
+        "fixtures": "Brass lanterns, recessed spots on walls, concealed cove, table lamps"
+      },
+      "furniture_language": "Solid-wood tables, cane chairs, low lounge seating, carved console, brass accents.",
+      "graphics": "Devanagari/Latin bilingual signage, craft-technique callouts, museum-style labels.",
+      "camera": {"lens": "28mm", "height_m": 1.3, "aspect": "16:9"},
+      "prompt_anchors": [
+        "honed Kota stone floor with thin brass inlay strips",
+        "hand-applied lime plaster with trowel marks",
+        "cane webbing and sheesham wood furniture",
+        "brushed brass pendant lanterns at 2700K",
+        "sandstone jaali screen casting patterned shadows"
+      ],
+      "prompt_negatives": ["machine-made printed patterns", "plastic cane", "orange chrome", "glossy laminate"],
+      "boq_hooks": ["natural stone", "jaali screens", "brass fixtures", "handloom fabrics", "canopy lighting"],
+      "reference_firms": ["Narsi", "Padams"]
+    },
+    {
+      "key": "tech-forward",
+      "name": "Tech Forward",
+      "tagline": "Precision, acoustics and invisible technology.",
+      "best_for": ["IT/ITES", "GCC", "product companies", "control rooms"],
+      "avoid_for": ["heritage homes", "craft-led retail"],
+      "cost_index": 1.1,
+      "palette": {
+        "primary": "#3C5A73",
+        "secondary": "#A9B7C4",
+        "accent": "#2FB3A6",
+        "neutral_dark": "#14181D",
+        "neutral_light": "#EEF2F5"
+      },
+      "materials": {
+        "floor": "Raised access floor with low-VOC carpet tiles; polished concrete in collaboration zones",
+        "wall": "Full-height acoustic panels, double-glazed partitions with manifestation, magnetic write-up walls",
+        "ceiling": "Exposed services with acoustic baffles; linear air slots; sensor-integrated luminaires",
+        "joinery": "Compact laminate and Fenix NTM with soft-touch matte, black steel, integrated cable management",
+        "fabric": "Acoustic-grade polyester, stain-resistant, in slate and teal",
+        "metal": "Anodised aluminium, matte black",
+        "accent": "Teal, electric blue used sparingly on graphics"
+      },
+      "lighting": {
+        "cct": "3500-4000K tunable white",
+        "lux": "400-500 lux, UGR<19, flicker-free",
+        "mood": "Bright, even, screen-friendly",
+        "fixtures": "Linear recessed LED, PoE sensors, task lights, display-wall wash"
+      },
+      "furniture_language": "Height-adjustable desks, ergonomic task chairs, sit-stand meeting tables, acoustic pods, lockers.",
+      "graphics": "Data-led environmental graphics, floor-level wayfinding, digital screens.",
+      "camera": {"lens": "20mm", "height_m": 1.5, "aspect": "16:9"},
+      "prompt_anchors": [
+        "height-adjustable sit-stand desks in a precise grid",
+        "double-glazed acoustic partitions with slim black frames",
+        "linear LED luminaires with clean ceiling grid",
+        "acoustic PET felt panels in slate grey",
+        "integrated cable management and monitor arms"
+      ],
+      "prompt_negatives": ["exposed wiring", "cluttered desks", "cable spaghetti", "glossy white plastic"],
+      "boq_hooks": ["access flooring", "acoustic panels", "height-adjustable desks", "PoE lighting", "acoustic pods"],
+      "reference_firms": ["Space Matrix", "Cherry Hill", "ANJ"]
+    },
+    {
+      "key": "hospitality-lounge",
+      "name": "Hospitality Lounge",
+      "tagline": "The office behaves like a good hotel: arrival, lounge, cafe, meeting.",
+      "best_for": ["client-facing floors", "coworking", "business parks", "sales centres"],
+      "avoid_for": ["deep-focus engineering floors", "regulated clean rooms"],
+      "cost_index": 1.2,
+      "palette": {
+        "primary": "#8E6B4E",
+        "secondary": "#4E5B52",
+        "accent": "#C08A4E",
+        "neutral_dark": "#241E1A",
+        "neutral_light": "#F5EFE7"
+      },
+      "materials": {
+        "floor": "Herringbone oak, patterned encaustic-look porcelain at cafe, wool rugs",
+        "wall": "Limewash, fluted timber, velvet acoustic panels, arched niches",
+        "ceiling": "Coffered or rafted with brass details, decorative pendants",
+        "joinery": "Fluted oak, fluted glass, marble counters, brass handles",
+        "fabric": "Velvet, mohair, linen in olive, rust, cream",
+        "metal": "Antique brass, bronze",
+        "accent": "Terracotta, olive, cream"
+      },
+      "lighting": {
+        "cct": "2700K",
+        "lux": "150-300 lux with task",
+        "mood": "Intimate, warm, layered",
+        "fixtures": "Pendant clusters, wall sconces, table lamps, picture lights, dimmable"
+      },
+      "furniture_language": "Lounge sofas, club chairs, marble cafe tables, banquettes, rugs, cushions.",
+      "graphics": "Editorial, menu-style, framed artwork, mirror.",
+      "camera": {"lens": "28mm", "height_m": 1.25, "aspect": "16:9"},
+      "prompt_anchors": [
+        "herringbone oak floor with a wool rug",
+        "fluted oak and antique brass details",
+        "olive velvet banquette seating at a marble cafe counter",
+        "2700K pendant cluster with warm pools of light",
+        "arched limewash niches with framed artwork"
+      ],
+      "prompt_negatives": ["cold white lighting", "chrome", "plastic chairs", "fluorescent strips"],
+      "boq_hooks": ["herringbone flooring", "banquette seating", "marble counter", "decorative lighting", "loose furniture"],
+      "reference_firms": ["Zyeta", "Padams"]
+    },
+    {
+      "key": "boutique-brutalist",
+      "name": "Boutique Brutalist",
+      "tagline": "Mass, shadow and texture. Board-formed concrete with warm timber.",
+      "best_for": ["flagship reception", "brands with strong identity", "architecture studios", "galleries"],
+      "avoid_for": ["low ceiling floors", "budget projects", "healthcare"],
+      "cost_index": 1.35,
+      "palette": {
+        "primary": "#9A968F",
+        "secondary": "#4A4642",
+        "accent": "#D2603A",
+        "neutral_dark": "#1B1A18",
+        "neutral_light": "#E7E3DC"
+      },
+      "materials": {
+        "floor": "Board-formed concrete or microcement, honed basalt at entries",
+        "wall": "Board-formed concrete, bush-hammered concrete, black steel",
+        "ceiling": "Exposed concrete soffit with formwork tie holes, linear slots",
+        "joinery": "Solid smoked oak, black steel, fluted glass",
+        "fabric": "Heavy wool, felt, leather in charcoal and rust",
+        "metal": "Blackened steel, patinated bronze",
+        "accent": "Rust, ochre, deep green"
+      },
+      "lighting": {
+        "cct": "3000K",
+        "lux": "200-400 lux",
+        "mood": "Sculptural, shadow-led",
+        "fixtures": "Recessed slots, magnetic track, large pendants, wall wash"
+      },
+      "furniture_language": "Monolithic timber table, sculptural chairs, low-slung lounge, stone plinths.",
+      "graphics": "Bold type, single accent, minimal signage.",
+      "camera": {"lens": "24mm", "height_m": 1.4, "aspect": "16:9"},
+      "prompt_anchors": [
+        "board-formed concrete with visible timber grain and tie holes",
+        "smoked oak monolithic boardroom table",
+        "blackened steel frames and fluted glass",
+        "dramatic 3000K wall wash revealing concrete texture",
+        "honed basalt floor with subtle sheen"
+      ],
+      "prompt_negatives": ["polished marble", "ornate details", "pastel colours", "glossy surfaces"],
+      "boq_hooks": ["architectural concrete", "microcement", "black steel", "smoked oak", "magnetic track lighting"],
+      "reference_firms": ["ANJ", "Space Matrix"]
+    },
+    {
+      "key": "scandinavian-light",
+      "name": "Scandinavian Light",
+      "tagline": "Pale timber, white walls, soft wool, maximum daylight.",
+      "best_for": ["startups", "design studios", "education", "healthcare-adjacent", "small offices"],
+      "avoid_for": ["dark heritage buildings", "luxury boardrooms"],
+      "cost_index": 0.95,
+      "palette": {
+        "primary": "#D9CBB8",
+        "secondary": "#8FA3AD",
+        "accent": "#C2703D",
+        "neutral_dark": "#3A3A38",
+        "neutral_light": "#FAF7F2"
+      },
+      "materials": {
+        "floor": "Pale ash or oak, white-washed; wool carpet tiles",
+        "wall": "Off-white matte paint, pale birch ply, acoustic felt",
+        "ceiling": "Painted white open ceiling or birch raft",
+        "joinery": "Birch ply with exposed edges, white laminate, rounded corners",
+        "fabric": "Wool, cotton, felt in pale grey, oat, muted blue",
+        "metal": "Powder-coated steel in off-white and black",
+        "accent": "Muted blue, ochre, forest green"
+      },
+      "lighting": {
+        "cct": "3000K",
+        "lux": "300-500 lux",
+        "mood": "Bright, soft, even",
+        "fixtures": "Opal globe pendants, paper lamps, linear LED, task lamps"
+      },
+      "furniture_language": "Plywood chairs, trestle tables, modular sofas, pin-up boards, plants.",
+      "graphics": "Simple sans-serif, one accent, playful illustration.",
+      "camera": {"lens": "24mm", "height_m": 1.4, "aspect": "16:9"},
+      "prompt_anchors": [
+        "pale ash timber with white-washed finish",
+        "off-white walls with soft daylight",
+        "birch ply furniture with exposed edges",
+        "opal glass globe pendants at 3000K",
+        "wool felt acoustic panels in muted blue"
+      ],
+      "prompt_negatives": ["dark walls", "heavy ornament", "glossy surfaces", "saturated colours"],
+      "boq_hooks": ["timber flooring", "birch ply joinery", "acoustic felt", "globe pendants"],
+      "reference_firms": ["Zyeta"]
+    },
+    {
+      "key": "mid-century-modern",
+      "name": "Mid-Century Modern",
+      "tagline": "Tapered legs, walnut, mustard and teal, honest construction.",
+      "best_for": ["design studios", "boutique offices", "client lounges", "hospitality"],
+      "avoid_for": ["corporate law", "healthcare", "industrial"],
+      "cost_index": 1.05,
+      "palette": {
+        "primary": "#8A5A34",
+        "secondary": "#3E6B6B",
+        "accent": "#D9A441",
+        "neutral_dark": "#2B241E",
+        "neutral_light": "#F3EAD9"
+      },
+      "materials": {
+        "floor": "Walnut or teak parquet, terrazzo at entries",
+        "wall": "Two-tone paint, vertical timber slats, terrazzo feature",
+        "ceiling": "Painted with brass ring detail or open with linear slots",
+        "joinery": "Walnut veneer, tapered legs, cane, terrazzo tops",
+        "fabric": "Wool, tweed, leather in mustard, teal, rust",
+        "metal": "Brass, blackened steel",
+        "accent": "Mustard, teal, burnt orange"
+      },
+      "lighting": {
+        "cct": "2700-3000K",
+        "lux": "250-400 lux",
+        "mood": "Warm, nostalgic, graphic",
+        "fixtures": "Sputnik chandelier, cone pendants, arc floor lamp, wall sconces"
+      },
+      "furniture_language": "Tapered-leg desks, moulded shell chairs, credenzas, low lounge, geometric rugs.",
+      "graphics": "Retro geometric patterns, bold type, vintage posters.",
+      "camera": {"lens": "28mm", "height_m": 1.35, "aspect": "16:9"},
+      "prompt_anchors": [
+        "walnut veneer with tapered legs and brass caps",
+        "terrazzo floor with brass divider strips",
+        "mustard and teal upholstery",
+        "sputnik brass chandelier at 2700K",
+        "vertical timber slat feature wall"
+      ],
+      "prompt_negatives": ["chrome", "glass brick", "neon", "minimal white box"],
+      "boq_hooks": ["parquet flooring", "walnut joinery", "terrazzo", "decorative pendants", "loose furniture"],
+      "reference_firms": ["Zyeta"]
+    },
+    {
+      "key": "executive-classic",
+      "name": "Executive Classic",
+      "tagline": "Authority, privacy and craft. Dark timber, leather, wool.",
+      "best_for": ["MD cabin", "boardroom", "law firms", "banks", "government"],
+      "avoid_for": ["startup floors", "creative studios", "small budgets"],
+      "cost_index": 1.4,
+      "palette": {
+        "primary": "#5A3A28",
+        "secondary": "#2E3A34",
+        "accent": "#9C7A3C",
+        "neutral_dark": "#1E1915",
+        "neutral_light": "#EFE7DA"
+      },
+      "materials": {
+        "floor": "Walnut parquet with wool carpet in boardroom, marble at entry",
+        "wall": "Wood panelling, fabric acoustic panels, damask-look wallpaper used sparingly",
+        "ceiling": "Coffered gypsum with cornice, concealed cove",
+        "joinery": "Walnut and mahogany veneer, brass hardware, leather inlay",
+        "fabric": "Wool, leather, velvet in forest, burgundy, cream",
+        "metal": "Antique brass, bronze",
+        "accent": "Burgundy, forest green, gold"
+      },
+      "lighting": {
+        "cct": "2700K",
+        "lux": "300-500 lux",
+        "mood": "Formal, warm, controlled",
+        "fixtures": "Chandelier, wall sconces, desk lamp, concealed cove, dimmable"
+      },
+      "furniture_language": "Executive desk with credenza, high-back leather chairs, boardroom table, lounge seating, bookcases.",
+      "graphics": "Framed credentials, etched glass, brass signage, formal type.",
+      "camera": {"lens": "28mm", "height_m": 1.3, "aspect": "16:9"},
+      "prompt_anchors": [
+        "walnut panelled walls with brass reveals",
+        "large executive desk in walnut with leather inlay",
+        "high-back leather chair and wool carpet",
+        "2700K chandelier with concealed cove lighting",
+        "marble entry with brass threshold strips"
+      ],
+      "prompt_negatives": ["open-plan benching", "bright colours", "industrial exposed services", "plastic"],
+      "boq_hooks": ["veneer panelling", "parquet", "wool carpet", "chandelier", "executive furniture"],
+      "reference_firms": ["Narsi", "Padams", "Hill International"]
+    },
+    {
+      "key": "creative-studio",
+      "name": "Creative Studio",
+      "tagline": "Colour, pin-up walls, flexible furniture and visible making.",
+      "best_for": ["advertising", "media", "design", "startups", "innovation labs"],
+      "avoid_for": ["law", "finance", "government"],
+      "cost_index": 0.9,
+      "palette": {
+        "primary": "#E86A3A",
+        "secondary": "#2E5E8A",
+        "accent": "#F2C14E",
+        "neutral_dark": "#22252B",
+        "neutral_light": "#F7F4EE"
+      },
+      "materials": {
+        "floor": "Polished concrete with coloured epoxy bands, carpet tiles in bright zones",
+        "wall": "Magnetic paint, chalkboard paint, pegboard, acoustic felt in bright colours",
+        "ceiling": "Exposed with colour-coded services, acoustic baffles",
+        "joinery": "Ply, MDF with painted finish, castors, open shelving",
+        "fabric": "Durable polyester, felt in primary colours",
+        "metal": "Powder-coated steel",
+        "accent": "Orange, blue, yellow, green"
+      },
+      "lighting": {
+        "cct": "3500K",
+        "lux": "400-500 lux",
+        "mood": "Bright, energetic, flexible",
+        "fixtures": "Track spots, pendant clusters, task lamps, festoon lighting in breakout"
+      },
+      "furniture_language": "Mobile tables, stackable chairs, soft seating, pin-up boards, whiteboard walls, reading nooks.",
+      "graphics": "Big type, illustration, project walls, changing displays.",
+      "camera": {"lens": "20mm", "height_m": 1.45, "aspect": "16:9"},
+      "prompt_anchors": [
+        "polished concrete floor with a painted orange circulation band",
+        "magnetic write-up walls covered in project prints",
+        "mobile plywood tables and stackable chairs",
+        "exposed ceiling with colour-coded services",
+        "bright acoustic felt panels in blue and yellow"
+      ],
+      "prompt_negatives": ["corporate beige", "executive leather", "ornate cornices", "glossy marble"],
+      "boq_hooks": ["polished concrete", "magnetic walls", "mobile furniture", "acoustic baffles", "whiteboards"],
+      "reference_firms": ["Zyeta", "Space Matrix"]
+    },
+    {
+      "key": "wellness-first",
+      "name": "Wellness First",
+      "tagline": "Air, light, acoustics and ergonomics designed before aesthetics.",
+      "best_for": ["healthcare", "wellness brands", "GCCs", "any ESG-led brief"],
+      "avoid_for": ["tight budgets", "deep-plan without daylight"],
+      "cost_index": 1.2,
+      "palette": {
+        "primary": "#A8BFA9",
+        "secondary": "#D8C9B4",
+        "accent": "#3F6B5C",
+        "neutral_dark": "#26302B",
+        "neutral_light": "#F4F6F1"
+      },
+      "materials": {
+        "floor": "Natural linoleum, cork, low-VOC carpet tiles",
+        "wall": "Clay plaster, acoustic PET felt, low-VOC paint",
+        "ceiling": "Acoustic rafts, high-performance luminaires, air-quality sensors",
+        "joinery": "FSC timber, low-formaldehyde boards, rounded edges",
+        "fabric": "Organic cotton, wool, no added formaldehyde",
+        "metal": "Powder-coated aluminium",
+        "accent": "Sage, clay, soft blue"
+      },
+      "lighting": {
+        "cct": "2700-4000K tunable, circadian",
+        "lux": "300-500 lux, glare-controlled",
+        "mood": "Calm, even, daylight-led",
+        "fixtures": "Tunable-white linear, daylight dimming, task lights, no flicker"
+      },
+      "furniture_language": "Ergonomic task chairs, sit-stand desks, soft focus booths, recliner wellness room, hydration bar.",
+      "graphics": "Calm wayfinding, air-quality dashboards, quiet-zone signage.",
+      "camera": {"lens": "24mm", "height_m": 1.4, "aspect": "16:9"},
+      "prompt_anchors": [
+        "calm sage and clay palette with natural materials",
+        "large operable windows with sheer blinds and daylight",
+        "ergonomic task chairs and sit-stand desks",
+        "acoustic rafts and soft indirect lighting",
+        "hydration bar with stone counter and plants"
+      ],
+      "prompt_negatives": ["harsh downlights", "glossy surfaces", "visual clutter", "cold blue light"],
+      "boq_hooks": ["low-VOC finishes", "acoustic rafts", "tunable lighting", "ergonomic furniture", "air-quality sensors"],
+      "reference_firms": ["Cherry Hill", "Space Matrix"]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+zone_id,name,type,floor,area_m2,capacity,adjacency,windows,window_wall,door_width_mm,clear_width_mm,clear_height_m,max_travel_m,acoustic_note,notes,source_ref,confidence
+Z01,Reception,reception,GF,48,0,Z02;Z03,1,S,1200,1800,3.2,22,Full-height acoustic wall to workstation,Brand wall on south; desk faces lift lobby,A-101,measured
+Z02,Waiting lounge,waiting,GF,22,4,Z01;Z03,1,S,1000,1500,3.2,22,,Two sofas and a low table,A-101,measured
+Z03,Workstation A,workstation,GF,480,55,Z01;Z06;Z13,2,S;E,1000,1800,3.2,30,Acoustic screens at 1.2 m,Benching in clusters of 6-8,A-101,measured
+Z04,Workstation B,workstation,GF,380,45,Z06;Z07;Z12,2,E,1000,1800,3.2,30,,Benching with sit-stand at 30%,A-101,measured
+Z05,Design studio,studio,GF,120,14,Z04;Z13,1,E,1000,1500,3.2,26,,Long tables and pin-up wall,A-101,measured
+Z06,Meeting 1,meeting,GF,28,8,Z03;Z04,0,,1000,1500,3.2,20,STC 45 partition,Display wall and acoustic panels,A-101,measured
+Z07,Meeting 2,meeting,GF,20,6,Z04;Z09,0,,1000,1500,3.2,20,STC 45 partition,Small meeting room,A-101,measured
+Z08,Boardroom,boardroom,GF,62,12,Z09;Z11,1,S,1200,1800,3.2,24,STC 50 and acoustic ceiling,Boardroom for 12 with credenza,A-101,measured
+Z09,Training room,training,GF,70,24,Z08;Z13,1,E,1200,1800,3.2,24,Acoustic separation to focus,Modular tables and writing wall,A-101,measured
+Z10,MD cabin,md_cabin,GF,42,0,Z08;Z11,1,S,1000,1500,3.2,18,STC 50; sealed door,Desk lounge and 4-seat table,A-101,measured
+Z11,Manager cabins,cabin,GF,42,0,Z10;Z08,0,,900,1200,3.2,18,STC 45,Three cabins of 14 m2,A-101,measured
+Z12,Pantry,pantry,GF,65,24,Z04;Z13,1,E,1200,1800,3.2,22,Acoustic lobby to workstation,Counter seating and communal table,A-101,measured
+Z13,Breakout,breakout,GF,55,12,Z03;Z05;Z12,1,E,1000,1500,3.2,20,Acoustic canopy,Soft seating and writable wall,A-101,measured
+Z14,Washrooms,washroom,GF,58,5,Z17,0,,900,1200,3.0,16,Full-height cubicles,Two blocks: gents and ladies,A-101,measured
+Z15,Server room,server,GF,12,0,Z17,0,,900,1200,3.0,12,Dedicated cooling,Racks and UPS,A-101,measured
+Z16,Store,store,GF,18,0,Z17,0,,900,1200,3.0,12,,Stationery and AV store,A-101,measured
+Z17,Circulation,circulation,GF,360,0,Z01;Z03;Z04;Z06;Z07;Z08;Z09;Z10;Z11;Z12;Z13;Z14;Z15;Z16,0,,1200,1800,3.2,40,,Main spine and lift lobby,A-101,measured

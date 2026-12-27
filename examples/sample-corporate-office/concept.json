@@ -1,0 +1,1151 @@
+{
+  "version": "1.0",
+  "style_key": "biophilic-contemporary",
+  "style_name": "Biophilic Contemporary",
+  "big_idea": "The Breathing Plan",
+  "tagline": "Space, light and air in the right proportions.",
+  "narrative": "Deep-plan zones are opened with a planted lightwell; focus benches sit at the glazing; meeting rooms become acoustic 'islands' in a green field. Wellbeing is designed, not appended.",
+  "client_insight": "Meridian Analytics operates in Data & analytics, and describes its culture as Engineering-led, low hierarchy, high collaboration. Friday demos are a ritual; the pantry is the town square., with 96 people and 31,344 sq ft to plan, in Gurugram. The design must be defensible to a CFO and desirable to a new joiner.",
+  "design_principles": [
+    {
+      "title": "Plan before finish",
+      "detail": "Every material decision follows the checked area schedule and the BOQ. Nothing is drawn that cannot be built or bought."
+    },
+    {
+      "title": "Wellbeing is a plan, not a product",
+      "detail": "Daylight, air, acoustics and ergonomics are resolved in the layout before any finish is chosen."
+    },
+    {
+      "title": "One palette, many rooms",
+      "detail": "Three to five materials repeated across the floor so 40 rooms read as one workplace."
+    },
+    {
+      "title": "Acoustic by plan",
+      "detail": "Noisy rooms are buffered, not just specified; meeting rooms are full-height and sealed."
+    },
+    {
+      "title": "Client-ready, build-ready",
+      "detail": "Every render is traceable to a zone, a BOQ line and a detail that a contractor can price."
+    }
+  ],
+  "spatial_strategy": {
+    "arrival": "Arrival is concentrated in Reception (144 m²): a crafted desk, a brand wall and a lounge, with a clear threshold into the work floor.",
+    "collaboration": "Collaboration is grouped in Pantry, Breakout, Meeting 1, Meeting 2 at the core, buffered from focus by storage, meeting rooms and acoustic ceilings.",
+    "focus": "Focus occupies 784 m² across 5 zone(s) on the glazing band, with benching, acoustic screens and task light.",
+    "support": "Support space (Server room, Store, Wellness room, Phone booths, Store 2) is stacked at the core, close to the riser and the goods route.",
+    "perimeter_rule": "Keep the glazing band for focus and daylight; push storage, meeting and services to the core."
+  },
+  "material_palette": [
+    {
+      "surface": "Floor",
+      "spec": "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+      "rationale": "Sets the acoustic and maintenance baseline; must survive 10 years of rolling chairs and trolleys.",
+      "boq_status": "in BOQ"
+    },
+    {
+      "surface": "Walls",
+      "spec": "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+      "rationale": "Carries the brand and the light; a matte, repairable finish ages better than gloss.",
+      "boq_status": "in BOQ"
+    },
+    {
+      "surface": "Ceiling",
+      "spec": "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+      "rationale": "The largest acoustic surface in the room; treat it as a design element, not a default.",
+      "boq_status": "in BOQ"
+    },
+    {
+      "surface": "Joinery",
+      "spec": "Solid ash and oak, rounded edges, open shelving with integrated planters",
+      "rationale": "The most touched surface in the office; specify for repair and re-finish.",
+      "boq_status": "in BOQ"
+    },
+    {
+      "surface": "Fabrics",
+      "spec": "Organic cotton, hemp, wool in sage, clay and sand",
+      "rationale": "Controls acoustics and comfort; specify for abrasion, cleanability and fire.",
+      "boq_status": "in BOQ"
+    },
+    {
+      "surface": "Metals",
+      "spec": "Patina bronze, matte black",
+      "rationale": "Used sparingly at touch points to signal quality without visual noise.",
+      "boq_status": "in BOQ"
+    },
+    {
+      "surface": "Accent",
+      "spec": "Terracotta, handmade ceramic, natural stone",
+      "rationale": "One accent, repeated, is stronger than many colours applied once.",
+      "boq_status": "in BOQ"
+    }
+  ],
+  "lighting_strategy": {
+    "layers": [
+      "Ambient: linear or recessed LED, 300–500 lux, UGR<19, 3500–4000K in focus zones.",
+      "Task: desk lamps or linear task lights at each bench; 500 lux on the work plane.",
+      "Accent: wall wash on the brand wall, pendants over meeting and pantry tables, 2700–3000K.",
+      "Controls: DALI-2 or BLE mesh, daylight dimming, occupancy sensing, scene presets."
+    ],
+    "cct": "3000-3500K",
+    "lux": "300-500 lux, daylight-linked dimming",
+    "fixtures": "Linear pendant with integrated planters, daylight sensors, warm cove, task lamps with fabric shades",
+    "mood": "Airy, dappled, circadian"
+  },
+  "furniture_strategy": [
+    "Rounded timber tables, upholstered booths, standing leaners, soft modular seating, integrated planters.",
+    "Benching with a shared spine, 30% sit-stand, monitor arms and cable trays; 1.4 × 0.7 m per seat minimum.",
+    "Meeting tables sized to the room (not the other way round), with integrated cable boxes and concealed AV.",
+    "Pantry as a social hub: counter seating, a communal table and durable, cleanable surfaces.",
+    "Soft seating on a rug to define the room without walls; specify for heavy commercial use.",
+    "Every loose furniture item is specified with a make, model or performance equivalent, and a BOQ line."
+  ],
+  "brand_layer": [
+    "One brand wall in reception, executed in the project's material palette, not vinyl.",
+    "Wayfinding at decision points only: lift lobby, corridor junctions, each department threshold.",
+    "Environmental graphics that tell the client's story with real project imagery, not stock.",
+    "A culture wall in the pantry or breakout with rotating team content."
+  ],
+  "wellbeing": [
+    "Daylight autonomy for at least 50% of workstations; glare control on east and west façades.",
+    "Acoustic zoning: STC 45+ for meeting and cabins, NRC 0.7+ ceilings over focus.",
+    "Low-VOC paints, adhesives and sealants; FSC or equivalent timber; no added urea-formaldehyde.",
+    "At least 30% sit-stand desks, ergonomic task chairs, and monitor arms at every screen.",
+    "IAQ sensors for CO2, PM2.5 and TVOC in dense zones; plants and green walls where maintenance allows."
+  ],
+  "area_intents": [
+    {
+      "zone_id": "Z01",
+      "name": "Reception",
+      "type": "reception",
+      "area_m2": 144.0,
+      "capacity": 0,
+      "intent": "A 144.0 m² arrival sequence that introduces the brand in one crafted gesture and gives visitors somewhere to wait properly.",
+      "key_moves": [
+        "A single crafted desk with a fluted or stone front, set at 1.1 m so the host can stand and greet.",
+        "Backlit brand wall with the logo in relief, not vinyl; a 3000K wash grazing the texture.",
+        "Waiting as a lounge, not a row of chairs: two sofas, a low table, a rug and a planter.",
+        "A threshold line in the floor (brass strip or stone border) marking public to private."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Solid ash and oak, rounded edges, open shelving with integrated planters",
+        "Patina bronze, matte black"
+      ],
+      "lighting": "3000-3500K layered lighting: cove, pendant and accent; dimmable scenes for day and evening.",
+      "furniture": [
+        "crafted reception desk",
+        "two lounge sofas",
+        "low table",
+        "rug",
+        "planters"
+      ],
+      "props": [
+        "a low arrangement of seasonal branches in a ceramic vessel",
+        "two architecture monographs on the low table",
+        "a brass bell on the desk"
+      ],
+      "people": "two visitors and a host, mid-conversation",
+      "boq_refs": [
+        "B019",
+        "B020",
+        "B021"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z02",
+      "name": "Waiting lounge",
+      "type": "waiting",
+      "area_m2": 96.0,
+      "capacity": 4,
+      "intent": "A 96.0 m² for 4 waiting designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "Keep the room's geometry exactly as drawn; do not add or remove walls.",
+        "Use the project palette and repeat a material from the adjacent space so the floor reads as one.",
+        "Design the lighting in three layers: ambient, task and accent.",
+        "Leave clear circulation of at least 900 mm around furniture."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "two lounge chairs",
+        "sofa",
+        "low table",
+        "magazine rack"
+      ],
+      "props": [
+        "a single well-chosen object, not a styled set"
+      ],
+      "people": "a few people mid-task at natural distance",
+      "boq_refs": [
+        "B062",
+        "B063"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z03",
+      "name": "Workstation A",
+      "type": "workstation",
+      "area_m2": 192.0,
+      "capacity": 26,
+      "intent": "A 192.0 m² for 26 focus band at the glazing: benching in clusters, acoustic screens, task light, and a clear 1.2 m route to the core.",
+      "key_moves": [
+        "Benching in clusters of 6–8 with a shared spine for power and data; 1.4 × 0.7 m per seat minimum.",
+        "Desks pulled to the glazing; storage and collaboration pushed to the core.",
+        "Acoustic screen at 1.2–1.35 m on the bench, in PET felt or fabric, to cut cross-talk.",
+        "A mix of sitting and sit-stand desks (at least 30%) with monitor arms and cable trays.",
+        "Task lighting at each cluster, not just ceiling grid, so the desk is lit without glare."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "1.4 × 0.7 m sit-stand desks",
+        "ergonomic task chairs",
+        "1.2 m acoustic screens",
+        "mobile pedestals",
+        "monitor arms"
+      ],
+      "props": [
+        "a ceramic mug, a notebook and a laptop at each third desk",
+        "a fabric pinboard above the bench",
+        "a few trailing plants on the storage spine"
+      ],
+      "people": "three or four people working at different desks, one standing on a call",
+      "boq_refs": [
+        "B022",
+        "B023",
+        "B024"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z04",
+      "name": "Pantry",
+      "type": "pantry",
+      "area_m2": 96.0,
+      "capacity": 20,
+      "intent": "A 96.0 m² for 20 social heart with a real counter, mixed seating and durable finishes; the room the floor is planned around.",
+      "key_moves": [
+        "A 3–5 m counter with a sink, dishwasher, under-counter fridge and a coffee machine.",
+        "A mix of counter seating, a communal table and two soft chairs; standing leaners at 1.05 m.",
+        "Durable, cleanable surfaces: quartz or sintered stone, stainless splashback, quarry tile or vinyl floor.",
+        "A servery hatch if the pantry serves a large floor; waste segregation built in."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "quartz or sintered stone counter",
+        "stainless splashback",
+        "Solid ash and oak, rounded edges, open shelving with integrated planters"
+      ],
+      "lighting": "3000K, high CRI, IP-rated downlights over wet zones; under-cabinet task strip in the pantry.",
+      "furniture": [
+        "3–5 m counter",
+        "counter stools",
+        "communal table",
+        "two soft chairs",
+        "under-counter fridge"
+      ],
+      "props": [
+        "a La Marzocco-style espresso machine on the counter",
+        "open shelving with stacked bowls",
+        "a fruit bowl",
+        "a chalkboard menu"
+      ],
+      "people": "two people making coffee, one person eating at the counter",
+      "boq_refs": [
+        "B046",
+        "B047",
+        "B048"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z05",
+      "name": "Breakout",
+      "type": "breakout",
+      "area_m2": 96.0,
+      "capacity": 10,
+      "intent": "A 96.0 m² for 10 collaboration room without walls: soft seating, a writable surface and an acoustic canopy.",
+      "key_moves": [
+        "A soft seating cluster with a rug, a low table and a planter to define the room without walls.",
+        "A standing leaner and a high table for quick stand-ups.",
+        "A writable wall or a screen for impromptu reviews.",
+        "Acoustic canopy or baffles above so the space does not spill into focus areas."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K layered lighting: cove, pendant and accent; dimmable scenes for day and evening.",
+      "furniture": [
+        "soft seating cluster",
+        "coffee table",
+        "rug",
+        "high leaner",
+        "planters"
+      ],
+      "props": [
+        "a bowl of oranges",
+        "a stack of cushions",
+        "a record player or a bookshelf"
+      ],
+      "people": "two people on a sofa, one person standing with a coffee",
+      "boq_refs": [
+        "B049",
+        "B064",
+        "B065"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z06",
+      "name": "Workstation B",
+      "type": "workstation",
+      "area_m2": 160.0,
+      "capacity": 20,
+      "intent": "A 160.0 m² for 20 focus band at the glazing: benching in clusters, acoustic screens, task light, and a clear 1.2 m route to the core.",
+      "key_moves": [
+        "Benching in clusters of 6–8 with a shared spine for power and data; 1.4 × 0.7 m per seat minimum.",
+        "Desks pulled to the glazing; storage and collaboration pushed to the core.",
+        "Acoustic screen at 1.2–1.35 m on the bench, in PET felt or fabric, to cut cross-talk.",
+        "A mix of sitting and sit-stand desks (at least 30%) with monitor arms and cable trays.",
+        "Task lighting at each cluster, not just ceiling grid, so the desk is lit without glare."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "1.4 × 0.7 m sit-stand desks",
+        "ergonomic task chairs",
+        "1.2 m acoustic screens",
+        "mobile pedestals",
+        "monitor arms"
+      ],
+      "props": [
+        "a ceramic mug, a notebook and a laptop at each third desk",
+        "a fabric pinboard above the bench",
+        "a few trailing plants on the storage spine"
+      ],
+      "people": "three or four people working at different desks, one standing on a call",
+      "boq_refs": [
+        "B025",
+        "B026"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z07",
+      "name": "Meeting 1",
+      "type": "meeting",
+      "area_m2": 48.0,
+      "capacity": 8,
+      "intent": "A 48.0 m² for 8 meeting room designed for a specific meeting size, with a display wall, acoustic panels and glare-free light.",
+      "key_moves": [
+        "A table sized to the room: 1.8 × 0.9 m for 6, 2.4 × 1.2 m for 8, 3.0 × 1.4 m for 10.",
+        "A display wall at eye level with a concealed camera bar and a soundbar; no visible cables.",
+        "Acoustic wall panels on at least two surfaces and a carpet or rug to control reverberation.",
+        "Glare-free lighting at 400 lux on the table, with a dimmable scene for presentations.",
+        "Glass door with manifestation at 1.0–1.4 m so the room is visible but not exposed."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "400 lux on the table, UGR<19, dimmable to 10% for projection; separate accent on the display wall.",
+      "furniture": [
+        "2.4 × 1.2 m table",
+        "8 ergonomic chairs",
+        "display wall",
+        "credenza"
+      ],
+      "props": [
+        "a carafe and four glasses on a tray",
+        "a bowl of fruit",
+        "a whiteboard with a half-finished diagram",
+        "a remote and a conference phone"
+      ],
+      "people": "five people around the table, one presenting",
+      "boq_refs": [
+        "B035",
+        "B036",
+        "B037"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z08",
+      "name": "Meeting 2",
+      "type": "meeting",
+      "area_m2": 48.0,
+      "capacity": 6,
+      "intent": "A 48.0 m² for 6 meeting room designed for a specific meeting size, with a display wall, acoustic panels and glare-free light.",
+      "key_moves": [
+        "A table sized to the room: 1.8 × 0.9 m for 6, 2.4 × 1.2 m for 8, 3.0 × 1.4 m for 10.",
+        "A display wall at eye level with a concealed camera bar and a soundbar; no visible cables.",
+        "Acoustic wall panels on at least two surfaces and a carpet or rug to control reverberation.",
+        "Glare-free lighting at 400 lux on the table, with a dimmable scene for presentations.",
+        "Glass door with manifestation at 1.0–1.4 m so the room is visible but not exposed."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "400 lux on the table, UGR<19, dimmable to 10% for projection; separate accent on the display wall.",
+      "furniture": [
+        "2.4 × 1.2 m table",
+        "8 ergonomic chairs",
+        "display wall",
+        "credenza"
+      ],
+      "props": [
+        "a carafe and four glasses on a tray",
+        "a bowl of fruit",
+        "a whiteboard with a half-finished diagram",
+        "a remote and a conference phone"
+      ],
+      "people": "five people around the table, one presenting",
+      "boq_refs": [
+        "B038",
+        "B039",
+        "B040"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z09",
+      "name": "Boardroom",
+      "type": "boardroom",
+      "area_m2": 96.0,
+      "capacity": 14,
+      "intent": "A 96.0 m² for 14 boardroom as the company's best room: one table, one brand wall, one lighting scene, no clutter.",
+      "key_moves": [
+        "A single table with no visible seams, in timber or stone, with integrated cable boxes.",
+        "Executive chairs with a high back and a quiet castor; 12–18 seats around one table.",
+        "A back-lit brand wall or artwork at the head of the table, with a concealed screen.",
+        "Acoustic treatment to NRC 0.8, a raised floor or carpet, and a separate control point.",
+        "A president's chair and a credenza with a water/tea point; no clutter on the table."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Solid ash and oak, rounded edges, open shelving with integrated planters",
+        "Patina bronze, matte black"
+      ],
+      "lighting": "3000-3500K layered lighting: cove, pendant and accent; dimmable scenes for day and evening.",
+      "furniture": [
+        "4.0–6.0 m boardroom table",
+        "12–18 executive chairs",
+        "credenza",
+        "ceiling microphone"
+      ],
+      "props": [
+        "a single long floral arrangement",
+        "leather writing pads and pens at each seat",
+        "a credenza with a tea set"
+      ],
+      "people": "eight people in a formal meeting, one speaking",
+      "boq_refs": [
+        "B041",
+        "B042",
+        "B043"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z10",
+      "name": "MD cabin",
+      "type": "md_cabin",
+      "area_m2": 64.0,
+      "capacity": 0,
+      "intent": "A 64.0 m² executive suite that balances authority with hospitality: desk, lounge and a small meeting table, all acoustically private.",
+      "key_moves": [
+        "A 2.4–3.0 m desk with a leather or stone inlay, positioned for a diagonal view of the door.",
+        "A separate lounge corner with two chairs and a low table for informal conversations.",
+        "A 6–8 seat meeting table if the cabin exceeds 30 m²; otherwise a round table for 4.",
+        "Acoustic privacy at STC 50+, blackout blinds, and a concealed AV point for board calls.",
+        "A private washroom or wardrobe if the brief allows; otherwise a strong storage wall."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Solid ash and oak, rounded edges, open shelving with integrated planters",
+        "Patina bronze, matte black"
+      ],
+      "lighting": "3000-3500K layered lighting: cove, pendant and accent; dimmable scenes for day and evening.",
+      "furniture": [
+        "2.4–3.0 m executive desk",
+        "leather high-back chair",
+        "two lounge chairs",
+        "low table",
+        "6–8 seat meeting table"
+      ],
+      "props": [
+        "a leather desk pad and a brass lamp",
+        "two framed photographs",
+        "a bookcase with a mix of books and objects"
+      ],
+      "people": "one person at the desk, one guest in the lounge chair",
+      "boq_refs": [
+        "B044"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z11",
+      "name": "Washrooms",
+      "type": "washroom",
+      "area_m2": 60.0,
+      "capacity": 6,
+      "intent": "A 60.0 m² for 6 washroom with a stone vanity, full-height cubicles and non-slip finishes; clean, bright and easy to maintain.",
+      "key_moves": [
+        "A vanity counter in stone or solid surface with a trough basin and sensor taps.",
+        "Full-height WC cubicles with a privacy latch and a coat hook; 900 mm clear door.",
+        "Non-slip floor tile, coved skirting, and a linear drain in the wet zone.",
+        "Exhaust and fresh air to ASHRAE 62.1; a baby-changing bench in at least one cubicle."
+      ],
+      "materials": [
+        "non-slip porcelain floor tile",
+        "solid-surface or stone vanity",
+        "large-format wall tile",
+        "stainless or brass hardware"
+      ],
+      "lighting": "3000K, high CRI, IP-rated downlights over wet zones; under-cabinet task strip in the pantry.",
+      "furniture": [
+        "stone vanity",
+        "trough basin",
+        "full-height cubicles",
+        "mirror shelf"
+      ],
+      "props": [
+        "a stone trough basin",
+        "a wall-mounted soap dispenser",
+        "a small plant on the vanity"
+      ],
+      "people": "no people",
+      "boq_refs": [
+        "B051",
+        "B052"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z12",
+      "name": "Server room",
+      "type": "server",
+      "area_m2": 40.0,
+      "capacity": 0,
+      "intent": "A 40.0 m² server designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "A raised floor or anti-static vinyl, with a dedicated cooling unit and a humidifier.",
+        "Cable management in trays, with a separate earth and a UPS bypass.",
+        "Access control, a fire suppression system and a water leak detector."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "server racks",
+        "UPS",
+        "cooling unit",
+        "cable trays"
+      ],
+      "props": [
+        "a single well-chosen object, not a styled set"
+      ],
+      "people": "a few people mid-task at natural distance",
+      "boq_refs": [
+        "B057"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z13",
+      "name": "Store",
+      "type": "store",
+      "area_m2": 30.0,
+      "capacity": 0,
+      "intent": "A 30.0 m² store designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "Heavy-duty shelving at 2.0 m with a clear aisle of 1.0 m.",
+        "A laminated or vinyl floor, LED strip lighting and a door viewer."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "shelving",
+        "trolley",
+        "step stool"
+      ],
+      "props": [
+        "a single well-chosen object, not a styled set"
+      ],
+      "people": "a few people mid-task at natural distance",
+      "boq_refs": [
+        "B055"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z14",
+      "name": "Wellness room",
+      "type": "wellness",
+      "area_m2": 40.0,
+      "capacity": 0,
+      "intent": "A 40.0 m² wellness designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "A reclining chair or day bed, dimmable warm light and a lockable door.",
+        "A small fridge, a sink and a changing area if the brief allows.",
+        "Acoustic isolation and a privacy blind; a fridge for medication if needed."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "reclining chair",
+        "side table",
+        "floor lamp",
+        "locker"
+      ],
+      "props": [
+        "a dimmable floor lamp",
+        "a water carafe",
+        "a folded blanket"
+      ],
+      "people": "no people",
+      "boq_refs": [
+        "B053"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z15",
+      "name": "Phone booths",
+      "type": "phone_booth",
+      "area_m2": 30.0,
+      "capacity": 3,
+      "intent": "A 30.0 m² for 3 phone booth designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "A 1.2 × 1.2 m acoustic pod with a stool, a small shelf and a USB-C outlet.",
+        "Ventilation at 4–6 air changes per hour; a occupancy indicator light.",
+        "A glazed door with manifestation for safety and a view out."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "acoustic pod",
+        "stool",
+        "shelf",
+        "USB-C outlet"
+      ],
+      "props": [
+        "a small shelf with a notebook",
+        "an occupancy indicator"
+      ],
+      "people": "one person on a call",
+      "boq_refs": [
+        "B054"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z16",
+      "name": "Workstation C",
+      "type": "workstation",
+      "area_m2": 144.0,
+      "capacity": 20,
+      "intent": "A 144.0 m² for 20 focus band at the glazing: benching in clusters, acoustic screens, task light, and a clear 1.2 m route to the core.",
+      "key_moves": [
+        "Benching in clusters of 6–8 with a shared spine for power and data; 1.4 × 0.7 m per seat minimum.",
+        "Desks pulled to the glazing; storage and collaboration pushed to the core.",
+        "Acoustic screen at 1.2–1.35 m on the bench, in PET felt or fabric, to cut cross-talk.",
+        "A mix of sitting and sit-stand desks (at least 30%) with monitor arms and cable trays.",
+        "Task lighting at each cluster, not just ceiling grid, so the desk is lit without glare."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "1.4 × 0.7 m sit-stand desks",
+        "ergonomic task chairs",
+        "1.2 m acoustic screens",
+        "mobile pedestals",
+        "monitor arms"
+      ],
+      "props": [
+        "a ceramic mug, a notebook and a laptop at each third desk",
+        "a fabric pinboard above the bench",
+        "a few trailing plants on the storage spine"
+      ],
+      "people": "three or four people working at different desks, one standing on a call",
+      "boq_refs": [
+        "B027",
+        "B028"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z17",
+      "name": "Design studio",
+      "type": "studio",
+      "area_m2": 108.0,
+      "capacity": 12,
+      "intent": "A 108.0 m² for 12 making space with long tables, pin-up walls and material storage within reach.",
+      "key_moves": [
+        "Long shared tables (2.4–3.0 m) for team working, with pin-up or magnetic walls behind.",
+        "Mobile storage pedestals and a material library within reach.",
+        "A large format printer and sample shelf integrated into the joinery.",
+        "Track lighting so the wall can be re-lit when the display changes."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "3.0 m shared tables",
+        "stools and task chairs",
+        "mobile storage",
+        "pin-up wall"
+      ],
+      "props": [
+        "material samples pinned to the wall",
+        "a long ruler and a cutting mat",
+        "a scale model on a shelf"
+      ],
+      "people": "three designers at a long table with samples",
+      "boq_refs": [
+        "B031",
+        "B032"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z18",
+      "name": "Training room",
+      "type": "training",
+      "area_m2": 108.0,
+      "capacity": 24,
+      "intent": "A 108.0 m² for 24 training room that re-configures in minutes: modular tables, a writing wall and a retractable screen.",
+      "key_moves": [
+        "Tiered or flat floor with a 2.4 m writing wall and a retractable screen.",
+        "Tables in 1.8 × 0.45 m modules that can be re-configured in 10 minutes.",
+        "Acoustic separation from focus zones; a double-door for equipment access.",
+        "Dimming and blackout so projected content is legible; induction loops for accessibility."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "400 lux on the table, UGR<19, dimmable to 10% for projection; separate accent on the display wall.",
+      "furniture": [
+        "modular 1.8 m tables",
+        "stackable chairs",
+        "writing wall",
+        " retractable screen"
+      ],
+      "props": [
+        "a single well-chosen object, not a styled set"
+      ],
+      "people": "a few people mid-task at natural distance",
+      "boq_refs": [
+        "B058",
+        "B059",
+        "B066",
+        "B067"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z19",
+      "name": "Manager cabins",
+      "type": "cabin",
+      "area_m2": 108.0,
+      "capacity": 0,
+      "intent": "A 108.0 m² cabin designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "Desk facing the door with a侧 guest chair pair; a round table for 4 for quick reviews.",
+        "Full-height acoustic partition to the slab, with a sealed door and drop seal.",
+        "A credenza behind the desk for files and a coffee machine; concealed cable management.",
+        "One wall as a write-up or pin-up surface so the room can work as a project room."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "1.8 m desk",
+        "high-back task chair",
+        "two guest chairs",
+        "credenza"
+      ],
+      "props": [
+        "a single well-chosen object, not a styled set"
+      ],
+      "people": "a few people mid-task at natural distance",
+      "boq_refs": [
+        "B045"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z20",
+      "name": "Workstation D",
+      "type": "workstation",
+      "area_m2": 180.0,
+      "capacity": 22,
+      "intent": "A 180.0 m² for 22 focus band at the glazing: benching in clusters, acoustic screens, task light, and a clear 1.2 m route to the core.",
+      "key_moves": [
+        "Benching in clusters of 6–8 with a shared spine for power and data; 1.4 × 0.7 m per seat minimum.",
+        "Desks pulled to the glazing; storage and collaboration pushed to the core.",
+        "Acoustic screen at 1.2–1.35 m on the bench, in PET felt or fabric, to cut cross-talk.",
+        "A mix of sitting and sit-stand desks (at least 30%) with monitor arms and cable trays.",
+        "Task lighting at each cluster, not just ceiling grid, so the desk is lit without glare."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "1.4 × 0.7 m sit-stand desks",
+        "ergonomic task chairs",
+        "1.2 m acoustic screens",
+        "mobile pedestals",
+        "monitor arms"
+      ],
+      "props": [
+        "a ceramic mug, a notebook and a laptop at each third desk",
+        "a fabric pinboard above the bench",
+        "a few trailing plants on the storage spine"
+      ],
+      "people": "three or four people working at different desks, one standing on a call",
+      "boq_refs": [
+        "B029",
+        "B030"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z21",
+      "name": "Meeting 3",
+      "type": "meeting",
+      "area_m2": 72.0,
+      "capacity": 10,
+      "intent": "A 72.0 m² for 10 meeting room designed for a specific meeting size, with a display wall, acoustic panels and glare-free light.",
+      "key_moves": [
+        "A table sized to the room: 1.8 × 0.9 m for 6, 2.4 × 1.2 m for 8, 3.0 × 1.4 m for 10.",
+        "A display wall at eye level with a concealed camera bar and a soundbar; no visible cables.",
+        "Acoustic wall panels on at least two surfaces and a carpet or rug to control reverberation.",
+        "Glare-free lighting at 400 lux on the table, with a dimmable scene for presentations.",
+        "Glass door with manifestation at 1.0–1.4 m so the room is visible but not exposed."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "400 lux on the table, UGR<19, dimmable to 10% for projection; separate accent on the display wall.",
+      "furniture": [
+        "2.4 × 1.2 m table",
+        "8 ergonomic chairs",
+        "display wall",
+        "credenza"
+      ],
+      "props": [
+        "a carafe and four glasses on a tray",
+        "a bowl of fruit",
+        "a whiteboard with a half-finished diagram",
+        "a remote and a conference phone"
+      ],
+      "people": "five people around the table, one presenting",
+      "boq_refs": [
+        "B068",
+        "B069"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z22",
+      "name": "Focus room",
+      "type": "focus",
+      "area_m2": 72.0,
+      "capacity": 10,
+      "intent": "A 72.0 m² for 10 focus designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "A library-like room with individual desks, task lights and acoustic panels.",
+        "No phone calls; a 'quiet' sign and a booking panel outside.",
+        "A long table for shared focus work and two soft chairs for reading."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows",
+        "acoustic PET felt or fabric panels"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "individual desks",
+        "task chairs",
+        "task lights",
+        "acoustic panels"
+      ],
+      "props": [
+        "a green banker lamp",
+        "a stack of books",
+        "a 'quiet' sign"
+      ],
+      "people": "two people reading quietly",
+      "boq_refs": [
+        "B033",
+        "B034"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z23",
+      "name": "Breakout 2",
+      "type": "breakout",
+      "area_m2": 72.0,
+      "capacity": 8,
+      "intent": "A 72.0 m² for 8 collaboration room without walls: soft seating, a writable surface and an acoustic canopy.",
+      "key_moves": [
+        "A soft seating cluster with a rug, a low table and a planter to define the room without walls.",
+        "A standing leaner and a high table for quick stand-ups.",
+        "A writable wall or a screen for impromptu reviews.",
+        "Acoustic canopy or baffles above so the space does not spill into focus areas."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K layered lighting: cove, pendant and accent; dimmable scenes for day and evening.",
+      "furniture": [
+        "soft seating cluster",
+        "coffee table",
+        "rug",
+        "high leaner",
+        "planters"
+      ],
+      "props": [
+        "a bowl of oranges",
+        "a stack of cushions",
+        "a record player or a bookshelf"
+      ],
+      "people": "two people on a sofa, one person standing with a coffee",
+      "boq_refs": [
+        "B050",
+        "B070",
+        "B071"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z24",
+      "name": "Store 2",
+      "type": "store",
+      "area_m2": 72.0,
+      "capacity": 0,
+      "intent": "A 72.0 m² store designed with the same palette and detail discipline as the rest of the floor.",
+      "key_moves": [
+        "Heavy-duty shelving at 2.0 m with a clear aisle of 1.0 m.",
+        "A laminated or vinyl floor, LED strip lighting and a door viewer."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "shelving",
+        "trolley",
+        "step stool"
+      ],
+      "props": [
+        "a single well-chosen object, not a styled set"
+      ],
+      "people": "a few people mid-task at natural distance",
+      "boq_refs": [
+        "B056"
+      ],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z25",
+      "name": "Main spine",
+      "type": "circulation",
+      "area_m2": 416.0,
+      "capacity": 0,
+      "intent": "A 416.0 m² circulation spine that orients, lights the walls and marks each department threshold.",
+      "key_moves": [
+        "A 1.5–1.8 m clear route with a continuous floor finish and a shadow-gap skirting.",
+        "Wayfinding at decision points, not every 5 m; a 3000K wall wash to reveal texture.",
+        "A structural or acoustic break at each department threshold."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "bench",
+        "wayfinding",
+        "planters"
+      ],
+      "props": [
+        "a bench at a landing",
+        "a framed print at a decision point"
+      ],
+      "people": "one person walking through, mid-stride",
+      "boq_refs": [],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z26",
+      "name": "Core west lobby",
+      "type": "circulation",
+      "area_m2": 200.0,
+      "capacity": 0,
+      "intent": "A 200.0 m² circulation spine that orients, lights the walls and marks each department threshold.",
+      "key_moves": [
+        "A 1.5–1.8 m clear route with a continuous floor finish and a shadow-gap skirting.",
+        "Wayfinding at decision points, not every 5 m; a 3000K wall wash to reveal texture.",
+        "A structural or acoustic break at each department threshold."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "bench",
+        "wayfinding",
+        "planters"
+      ],
+      "props": [
+        "a bench at a landing",
+        "a framed print at a decision point"
+      ],
+      "people": "one person walking through, mid-stride",
+      "boq_refs": [],
+      "render_notes": ""
+    },
+    {
+      "zone_id": "Z27",
+      "name": "Core east lobby",
+      "type": "circulation",
+      "area_m2": 120.0,
+      "capacity": 0,
+      "intent": "A 120.0 m² circulation spine that orients, lights the walls and marks each department threshold.",
+      "key_moves": [
+        "A 1.5–1.8 m clear route with a continuous floor finish and a shadow-gap skirting.",
+        "Wayfinding at decision points, not every 5 m; a 3000K wall wash to reveal texture.",
+        "A structural or acoustic break at each department threshold."
+      ],
+      "materials": [
+        "Natural linoleum or cork in focus zones, stone-look porcelain at entries, wool carpet tiles with leaf motifs",
+        "Living green wall with irrigation cassette, clay plaster, vertical timber battens, acoustic PET felt in moss green",
+        "Exposed or rafted with timber battens and hanging planters; skylight where structure allows"
+      ],
+      "lighting": "3000-3500K ambient at 300-500 lux, daylight-linked dimming plus task light at each workstation.",
+      "furniture": [
+        "bench",
+        "wayfinding",
+        "planters"
+      ],
+      "props": [
+        "a bench at a landing",
+        "a framed print at a decision point"
+      ],
+      "people": "one person walking through, mid-stride",
+      "boq_refs": [],
+      "render_notes": ""
+    }
+  ],
+  "scope_alignment": {
+    "in_scope_items": 69,
+    "in_scope_value": 68660240.0,
+    "excluded_items": [
+      {
+        "item_id": "B060",
+        "description": "Custom AV credenza and joinery"
+      }
+    ],
+    "by_client_items": [
+      {
+        "item_id": "B061",
+        "description": "Structural alterations to core wall"
+      }
+    ],
+    "value_add_items": [],
+    "rule": "A render may show an element only if it is in scope in the BOQ or explicitly listed as a value-add in this concept."
+  },
+  "assumptions": [
+    "Areas are net internal, measured from the 2D drawing; wall thicknesses and columns are excluded unless noted.",
+    "Ceiling heights are clear structural heights; services zones are assumed to be 600–900 mm deep.",
+    "The building provides base-build power, HVAC and fire hydrant to the floor plate unless the brief says otherwise.",
+    "Finishes are priced at mid-market Indian rates; imported finishes are flagged where specified."
+  ],
+  "risks": [
+    "Programme coverage is very high; there is little slack for structure, shafts or future change.",
+    "Render images are design intent, not construction documents; dimensions must be verified on site."
+  ],
+  "deliverables": {
+    "proposal_pptx": "out/proposal.pptx",
+    "render_zip": "out/renders.zip",
+    "sketchup": "out/build_model.rb",
+    "web_3d": "out/3d-preview.html",
+    "plan_svg": "out/plan.svg"
+  }
+}
