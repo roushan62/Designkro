@@ -276,6 +276,13 @@ See [examples/README.md](examples/README.md) and
 
 ---
 
+## Continuous integration
+
+`docs/ci.yml.example` is a GitHub Actions workflow that compiles every module,
+runs the sample pipeline on Python 3.9, 3.11 and 3.12, validates the generated
+artefacts and uploads them. Copy it to `.github/workflows/ci.yml` to enable it
+(your GitHub App needs the `workflows` permission).
+
 ## Contributing
 
 Issues and pull requests are welcome. Before opening one:

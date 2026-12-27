@@ -44,8 +44,9 @@ First public release.
   27 zones, 71-line BOQ, 5 real renders, a 17-slide deck, a 3D preview and a
   SketchUp builder.
 - **Plugin manifests** for the Claude Code marketplace (`.claude-plugin/`).
-- **CI workflow** that compiles every module, runs the sample pipeline on
-  Python 3.9/3.11/3.12 and validates the generated artefacts.
+- **CI workflow** (`docs/ci.yml.example`) that compiles every module, runs the
+  sample pipeline on Python 3.9/3.11/3.12 and validates the generated
+  artefacts. Copy it to `.github/workflows/ci.yml` to enable Actions.
 - **Validator** (`tools/validate_outputs.py`) for PPTX, ZIP, SVG, HTML and the
   QC report.
 
