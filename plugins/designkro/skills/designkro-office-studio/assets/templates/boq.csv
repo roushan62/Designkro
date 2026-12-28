@@ -1,0 +1,38 @@
+item_id,category,description,zone_id,quantity,unit,rate,scope,notes
+B001,partitions,100 mm gypsum partition with 50 mm acoustic insulation,Z03,340,sqm,1450,in_scope,Full height to slab
+B002,partitions,Double-glazed acoustic partition with slim black frames,Z06,64,sqm,4200,in_scope,STC 45
+B003,partitions,Fluted oak screen to reception backdrop,Z01,12,sqm,6800,in_scope,Feature only
+B004,ceilings,Exposed ceiling with acoustic rafts and black-painted services,Z03,480,sqm,980,in_scope,Services painted
+B005,ceilings,Gypsum false ceiling with concealed cove,Z08,62,sqm,1650,in_scope,Boardroom
+B006,flooring,Engineered oak timber 190 mm planks with natural oil,Z03,860,sqm,2100,in_scope,All focus and meeting areas
+B007,flooring,Commercial carpet tiles 500x500 with acoustic backing,Z04,380,sqm,1150,in_scope,Workstation B
+B008,flooring,Non-slip porcelain tile in wet areas,Z14,58,sqm,1350,in_scope,Washrooms
+B009,doors,Solid flush door with acoustic seals and lever hardware,Z08,4,nos,28000,in_scope,Boardroom and MD
+B010,doors,Fire-rated door to server room,Z15,1,nos,42000,in_scope,2-hour rating
+B011,workstations,Height-adjustable sit-stand desk 1400x700 with cable tray,Z03,34,nos,24500,in_scope,30% of seats
+B012,workstations,Fixed benching desk 1400x700 with shared spine,Z04,80,nos,12800,in_scope,Remainder
+B013,seating,Ergonomic task chair with mesh back and adjustable arms,Z03,114,nos,9800,in_scope,All workstations
+B014,furniture,Reception desk in fluted oak with stone top,Z01,1,nos,485000,in_scope,Custom
+B015,furniture,Boardroom table 4800x1600 in walnut veneer with cable boxes,Z08,1,nos,620000,in_scope,12 seats
+B016,furniture,Modular soft seating for breakout,Z13,1,lot,385000,in_scope,Sofa and lounge chairs
+B017,furniture,Custom credenza and joinery for MD cabin,Z10,1,lot,265000,in_scope,Walnut veneer
+B018,lighting,Deep-recessed anti-glare downlight 3000K UGR<19,Z03,180,nos,3200,in_scope,Focus zones
+B019,lighting,Linear pendant 3000K over meeting and pantry tables,Z06,24,nos,18500,in_scope,Dimmable
+B020,lighting,Decorative brass pendant cluster over reception,Z01,1,lot,145000,in_scope,Feature
+B021,electrical,Floor box with power data and USB-C at each desk,Z03,114,nos,4200,in_scope,Integrated
+B022,electrical,Lighting control DALI-2 with daylight and occupancy sensors,Z03,1,lot,485000,in_scope,Whole floor
+B023,hvac,VRF indoor units and linear diffusers,Z03,1,lot,1850000,in_scope,Retained base build
+B024,it_av,Dual display and camera bar for boardroom,Z08,1,lot,420000,in_scope,Concealed
+B025,it_av,Acoustic pods for phone calls,Z04,4,nos,185000,in_scope,1.2x1.2 m
+B026,signage,Reception brand wall with relief logo,Z01,1,nos,185000,in_scope,Brushed brass
+B027,signage,Wayfinding and room signage system,Z17,1,lot,145000,in_scope,Eco brass
+B028,soft_furnishings,Sheer roller blinds to east and south glazing,Z03,220,sqm,1250,in_scope,Glare control
+B029,greenery,Living green wall with irrigation cassette,Z01,14,sqm,8500,in_scope,Reception backdrop
+B030,greenery,Interior planting and maintenance for year one,Z13,1,lot,180000,in_scope,Planters
+B031,washroom,Stone vanity with trough basin and sensor taps,Z14,2,nos,145000,in_scope,Gents and ladies
+B032,washroom,Full-height WC cubicles with privacy latch,Z14,5,nos,48000,in_scope,Compact laminate
+B033,pantry,Pantry counter with sink dishwasher and under-counter fridge,Z12,1,lot,685000,in_scope,Quartz top
+B034,pantry,Coffee machine and grinder,Z12,1,nos,185000,in_scope,Commercial
+B035,misc,Preliminaries protection and hoarding,Z17,1,lot,320000,in_scope,Whole floor
+B036,furniture,Executive desk and lounge for MD cabin,EXCLUDED_ZONE,1,lot,0,excluded,Not in current scope
+B037,civil,Structural alterations to core wall,EXCLUDED_ZONE,1,lot,0,by_client,Client's contractor

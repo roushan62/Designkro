@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Designkro generated outputs (the inputs are tracked, the outputs are rebuilt)
+**/out/
+**/renders/images/*
+**/renders/plan.json
+**/renders/render_jobs.jsonl
+**/renders/render_prompts.md
+**/renders/prompts/
+**/.designkro/
+**/plan/
+
+# Rendered and packed deliverables
+*.pptx
+*.zip
+*.skp
+*.dae
+*.obj
+
+# ...except the five sample renders that ship with the example project
+!examples/sample-corporate-office/renders/images/
+!examples/sample-corporate-office/renders/images/*.jpg
+!examples/sample-corporate-office/renders/images/*.png

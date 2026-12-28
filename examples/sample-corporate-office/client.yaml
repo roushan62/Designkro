@@ -1,0 +1,30 @@
+company: "Meridian Analytics"
+sector: "Data & analytics"
+hq: "Bengaluru"
+city: "Gurugram"
+website: "https://meridian.example"
+
+brand_personality: "Calm, precise, generous"
+brand_values: "Evidence, craft, long-term thinking"
+brand_colours: "#0F2A3F, #C8A96A, #F2EDE6"
+logo_notes: "Wordmark in a geometric sans; no symbol. Do not stretch or recolour."
+
+culture: "Engineering-led, low hierarchy, high collaboration. Friday demos are a ritual; the pantry is the town square."
+decision_makers:
+  - "Head of Workplace — approves design and budget"
+  - "CFO — approves cost per seat"
+  - "Brand lead — approves graphics and client areas"
+work_patterns: "Hybrid: 3 days in office, peak attendance Tuesday to Thursday."
+headcount: 120
+growth_plan: "20% growth in 24 months; no additional floor."
+
+client_facing: "Yes — enterprise clients visit the boardroom and reception weekly."
+esg_targets: "LEED Gold, low-VOC materials, 30% reduction in lighting energy."
+accessibility: "One accessible workstation per 50 seats; accessible washroom on the floor."
+
+references:
+  - "A calm, crafted office with daylight and planting."
+  - "A boardroom that feels like the best room in the building."
+  - "No open-plan noise in client areas."
+
+notes: "The client rejected a previous scheme for being too 'startup playful'. They want evidence, not decoration."
